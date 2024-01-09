@@ -3,6 +3,8 @@ I recently made a critical change in the latest update for Project FU for Foundr
 **Action Required for Users with Existing Worlds:**
 If you have existing worlds created with an older version of the FU system (both Legacy & Main Build [pre-2.1.0]), please note that you will need to take the following steps:
 
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/034b89e7-b31e-4a14-9cec-74fea8852f45
+
 **[NOTE]** Always make sure to back up your world before attempting to make changes!
 1. Navigate to the following directory
 - Windows
