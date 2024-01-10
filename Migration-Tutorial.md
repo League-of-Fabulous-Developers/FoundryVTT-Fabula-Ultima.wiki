@@ -22,9 +22,16 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
 Do note that while most of data would transfer over from Legacy Build to the new Project FU Build, there are a few exceptions.
 
 - Class Benefits
-- Weapon hand, type, and category
+- Weapon hand, type, and category (changed from uppercase to all lowercase)
 - NPC Affinities
 - And Character Bonds
+- NPC consumables has been **removed** and will not be available upon updating
 
-Expect data for the following fields to not transfer over until a migration script is implemented in the late future.
+Expect data for the following fields to not transfer over until a migration script is implemented in the late future. You can still access inaccessible data by exporting your Actor/Item Data as a json.
 
+To update to Project FU from Legacy Build you can follow the Sem-Automatic Installation guide:
+1. Delete the legacy build from your game systems tab. (Installing new system will automatically overwrite Legacy build)
+2. Open the Foundry Setup screen and navigate to the Game Systems tab.
+3. Click the "Install System" button.
+4. Use the following Manifest URL: `https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/releases/latest/download/system.json`
+5. Click "Install."
