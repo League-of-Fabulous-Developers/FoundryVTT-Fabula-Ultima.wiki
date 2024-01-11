@@ -13,7 +13,7 @@ Determining the item type  can be accessed through: `item.type`
 
 #### Main Stat Attributes
 
-- Replace `<key>` with the following: `dex, ins, mig, wlp`
+- Replace `<key>` with one of the following: `dex, ins, mig, wlp`
   - Base: `system.attributes.<key>.base`
   - Current*: `system.attributes.<key>.current`
   - Bonus: `system.attributes.<key>.bonus`
