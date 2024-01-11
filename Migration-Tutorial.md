@@ -41,11 +41,11 @@ To update to Project FU from Legacy Build you can follow the Sem-Automatic Insta
 **Migrating World for Forge Users:**
 To migrate a world to be used with the new system first you need to navigate to *Game Configuration*.
 
-
+![Game_Configuration](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/2b188216-7b57-43f3-8502-b0dcfb539cf6)
 
 Then, you will see several options. If you only have 1 world, you will just click Export World if you have 2 or more worlds, you will need to select the world and then click Export World.
 
-
+![Export_World](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/ffaf8e0b-7114-417c-aaeb-b9fef6d4041c)
 
 1. From there, it will download a .zip of your world files. You will want to extract it.
 2. Navigate to the `world.json` file that can found inside of the `world/` folder
@@ -55,14 +55,14 @@ Then, you will see several options. If you only have 1 world, you will just clic
 
  I've made a video of what that looks like for Windows 11.
 
-
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/51f1e890-60da-4fc3-8197-4ba53815ad57
 
 Then, back at game configurations, they will need to choose Summon Import Wizard
 
-
+![Import_Wizard](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/9f60c66e-1277-4047-9054-86c42ae1a28c)
 
 Lastly, you'll just need to choose ZIP from the top options, browse to the newly created .zip package and import it, uncheck "Install found packages from the Bazaar", then click Analyze.
 
-
+![Import](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/31a0f551-8a0d-4e1d-a805-113a3f1712ae)
 
 It should then import the system - HOPEFULLY modifying the existing world data to reflect.
