@@ -65,4 +65,4 @@ Lastly, you'll just need to choose ZIP from the top options, browse to the newly
 
 ![Import](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/31a0f551-8a0d-4e1d-a805-113a3f1712ae)
 
-It should then import the system - HOPEFULLY modifying the existing world data to reflect.
+It should then import the edited world - HOPEFULLY making it compatible to use with the new system.
