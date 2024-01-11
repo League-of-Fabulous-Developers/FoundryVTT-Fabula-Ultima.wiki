@@ -14,9 +14,10 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
 - Linux
 `/home/$USER/.local/share/FoundryVTT/Data/worlds/<worldname>/world.json`
 2. Edit this file with any text editor.
-3. Find the corresponding lines `"system": "fabulaultima",` and replace it with the following `"system": "projectfu",`
+3. Find the corresponding lines `"system": "fabulaultima",` and replace each one of them with the following `"system": "projectfu",`
 4. Save changes
 5. Relaunch Foundry VTT
+
 
 **If you are upgrading from Legacy Build:**
 Do note that while most of data would transfer over from Legacy Build to the new Project FU Build, there are a few exceptions.
@@ -35,3 +36,33 @@ To update to Project FU from Legacy Build you can follow the Sem-Automatic Insta
 3. Click the "Install System" button.
 4. Use the following Manifest URL: `https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/releases/latest/download/system.json`
 5. Click "Install."
+
+
+**Migrating World for Forge Users:**
+To migrate a world to be used with the new system first you need to navigate to *Game Configuration*.
+
+
+
+Then, you will see several options. If you only have 1 world, you will just click Export World if you have 2 or more worlds, you will need to select the world and then click Export World.
+
+
+
+1. From there, it will download a .zip of your world files. You will want to extract it.
+2. Navigate to the `world.json` file that can found inside of the `world/` folder
+3. Edit this file with any text editor.
+4. Find the corresponding lines `"system": "fabulaultima",` and replace each one of them with the following `"system": "projectfu",`
+5. Then re-zip the parent folder into a new .zip package.
+
+ I've made a video of what that looks like for Windows 11.
+
+
+
+Then, back at game configurations, they will need to choose Summon Import Wizard
+
+
+
+Lastly, you'll just need to choose ZIP from the top options, browse to the newly created .zip package and import it, uncheck "Install found packages from the Bazaar", then click Analyze.
+
+
+
+It should then import the system - HOPEFULLY modifying the existing world data to reflect.
