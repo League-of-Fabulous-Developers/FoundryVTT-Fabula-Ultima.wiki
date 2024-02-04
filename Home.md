@@ -2,7 +2,8 @@ This is a the documentation for the unofficial Fabula Ultima game system for Fou
 
 # Contents
 
-- [Attribute Keys](Attribute-Keys)
+- [Actor Attribute Keys](Actor-Attribute-Keys)
+- [Item Attribute Keys](Item-Attribute-Keys)
 - [System Settings](System-Settings)
 - [Character Sheet](Character-Sheet)
 - [NPC Sheet](NPC-Sheet)
