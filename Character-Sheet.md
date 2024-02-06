@@ -1,6 +1,16 @@
 # Actor Sheet
 
-WIP 
+**Work in Progress (WIP)**
 
 ## Creating Clocks
-Here is a video on setting up clocks in the pc/npc sheet.
+
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/59ebc47c-9665-4a50-bc9d-aa83ef1dc98f
+
+In both the character and NPC actor sheets, you can add clocks.
+
+1. Create a new item. Currently, the following items have clocks built into them (miscAbility, zeroPower, rule).
+
+2. You will find the clock icon; tick it, and new options will appear, allowing you to change attributes of the clock.   ![Clock Icon](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/ceb852b0-181e-4cee-8d02-5be195cfb9df)
+
+3. A mini clock will appear in the item row. If you want a larger one that will appear in the Stats menu, you can favorite the item.
+
