@@ -14,3 +14,4 @@ In both the character and NPC actor sheets, you can add clocks.
 
 3. A mini clock will appear in the item row. If you want a larger one that will appear in the Stats menu, you can favorite the item.
 
+4. Left-click to select and tick, right-click to reset the clock.
