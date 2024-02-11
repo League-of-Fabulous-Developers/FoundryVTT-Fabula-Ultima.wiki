@@ -1,6 +1,8 @@
 # Actor Sheet
 
-**Work in Progress (WIP)**
+The PC/NPC Sheet
+
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/245682d9-7785-4124-bd9f-4865344fac95)
 
 ## Creating Clocks
 
