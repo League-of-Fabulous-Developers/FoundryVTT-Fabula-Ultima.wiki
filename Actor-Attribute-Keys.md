@@ -83,20 +83,20 @@ To edit current affinities with active effects:
 
 #### Global Accuracy Bonuses
 
-- Accuracy Check: `system.accuracy.bonuses.accuracyCheck`
-- Magic Check: `system.accuracy.bonuses.magicCheck`
-- Opposed Check: `system.accuracy.bonuses.opposedCheck`
-- Open Check: `system.accuracy.bonuses.openCheck`
-- Arcane: `system.accuracy.bonuses.arcane`
-- Bow: `system.accuracy.bonuses.bow`
-- Brawling: `system.accuracy.bonuses.brawling`
-- Dagger: `system.accuracy.bonuses.dagger`
-- Firearm: `system.accuracy.bonuses.firearm`
-- Flail: `system.accuracy.bonuses.flail`
-- Heavy: `system.accuracy.bonuses.heavy`
-- Spear: `system.accuracy.bonuses.spear`
-- Sword: `system.accuracy.bonuses.sword`
-- Thrown: `system.accuracy.bonuses.thrown`
+- Accuracy Check: `system.bonuses.accuracy.accuracyCheck`
+- Magic Check: `system.bonuses.accuracy.magicCheck`
+- Opposed Check: `system.bonuses.accuracy.opposedCheck`
+- Open Check: `system.bonuses.accuracy.openCheck`
+- Arcane: `system.bonuses.accuracy.arcane`
+- Bow: `system.bonuses.accuracy.bow`
+- Brawling: `system.bonuses.accuracy.brawling`
+- Dagger: `system.bonuses.accuracy.dagger`
+- Firearm: `system.bonuses.accuracy.firearm`
+- Flail: `system.bonuses.accuracy.flail`
+- Heavy: `system.bonuses.accuracy.heavy`
+- Spear: `system.bonuses.accuracy.spear`
+- Sword: `system.bonuses.accuracy.sword`
+- Thrown: `system.bonuses.accuracy.thrown`
 
 #### Global Damage Bonuses
 
