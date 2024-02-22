@@ -87,15 +87,21 @@ To edit current affinities with active effects:
 - Magic Check: `system.bonuses.accuracy.magicCheck`
 - Opposed Check: `system.bonuses.accuracy.opposedCheck`
 - Open Check: `system.bonuses.accuracy.openCheck`
+
+##### Melee Bonuses
+
 - Arcane: `system.bonuses.accuracy.arcane`
-- Bow: `system.bonuses.accuracy.bow`
 - Brawling: `system.bonuses.accuracy.brawling`
 - Dagger: `system.bonuses.accuracy.dagger`
-- Firearm: `system.bonuses.accuracy.firearm`
 - Flail: `system.bonuses.accuracy.flail`
 - Heavy: `system.bonuses.accuracy.heavy`
 - Spear: `system.bonuses.accuracy.spear`
 - Sword: `system.bonuses.accuracy.sword`
+
+##### Ranged Bonuses
+
+- Bow: `system.bonuses.accuracy.bow`
+- Firearm: `system.bonuses.accuracy.firearm`
 - Thrown: `system.bonuses.accuracy.thrown`
 
 #### Global Damage Bonuses
@@ -113,10 +119,11 @@ To edit current affinities with active effects:
 - Sword: `system.bonuses.damage.sword`
 - Thrown: `system.bonuses.damage.thrown`
 
-#### Example: Granting "Melee Weapon Mastery"
+#### Example: Granting "Ranged Weapon Mastery"
 
-This skill provides an SL bonus to all **melee** weapons.
+This skill provides an SL bonus to all **range** weapons.
 This is how you'd create the following active effect.
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/9f80da73-1ce6-4c24-99b3-266640fddb98)
 
 ### Character Specific Attributes
 
