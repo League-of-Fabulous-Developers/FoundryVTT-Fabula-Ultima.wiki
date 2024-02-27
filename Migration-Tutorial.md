@@ -28,6 +28,19 @@ Do note that while most of data would transfer over from Legacy Build to the new
 - And Character Bonds
 - NPC consumables has been **removed** and will not be available upon updating
 
+> [!IMPORTANT]
+> When migrating from the legacy version you might run into problems with the following types of document:
+> * Character
+> * NPC
+> * Class
+> * Misc. Ability
+> * Spell
+> * Weapon
+> There may be cases where any of these document types do not retain certain changes through a reload of Foundry.
+> In that case, please duplicate the document and remove the old document. The new document should work without problems.
+> For more information see [this comment](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/issues/81#issuecomment-1967685926)
+
+
 Expect data for the following fields to not transfer over until a migration script is implemented in the late future. You can still access inaccessible data by exporting your Actor/Item Data as a json.
 
 To update to Project FU from Legacy Build you can follow the Sem-Automatic Installation guide:
