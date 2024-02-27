@@ -36,6 +36,7 @@ Do note that while most of data would transfer over from Legacy Build to the new
 > * Misc. Ability
 > * Spell
 > * Weapon
+>
 > There may be cases where any of these document types do not retain certain changes through a reload of Foundry.
 > In that case, please duplicate the document and remove the old document. The new document should work without problems.
 > For more information see [this comment](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/issues/81#issuecomment-1967685926)
