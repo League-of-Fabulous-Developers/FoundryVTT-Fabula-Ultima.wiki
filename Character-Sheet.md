@@ -14,7 +14,7 @@
 
 # Creating Clocks
 
-https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/59ebc47c-9665-4a50-bc9d-aa83ef1dc98f
+<https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/59ebc47c-9665-4a50-bc9d-aa83ef1dc98f>
 
 In both the character and NPC actor sheets, you can add clocks.
 
@@ -25,3 +25,34 @@ In both the character and NPC actor sheets, you can add clocks.
 3. A mini clock will appear in the item row. If you want a larger one that will appear in the Stats menu, you can favorite the item.
 
 4. Left-click to select and tick, right-click to reset the clock.
+
+# Behavior Roll Mechanic
+
+The behavior roll mechanic is based on the random targeting ruleset found in Core Rulebook pg. 297.
+
+### Enabling Behavior Roll
+
+1. **Navigate to Configure Settings**.
+2. Under "Manage Behavior Roll", tick "Enable Behavior Roll?"
+
+### Setting Up
+
+1. Provide an input for "Total Party Members" to determine the number of players in the party for target priority.
+2. In the NPC Sheet a new Behavior tab will appear.
+   - Create new behaviors or toggle them to make them inactive.
+   - **Active Behaviors**: Items added to the behavior roll.
+   - **Inactive Behaviors**: Removed from the behavior roll.
+
+### Adding Items to Behavior Roll
+
+![Add to Behavior Roll](image.png)
+
+### Triggering the Behavior Roll
+
+![Trigger Behavior Roll](image-1.png)
+
+### Chat Messages
+
+In the chat messsages tab, a randomized selected behavior and a target priority will appear. You can catagorize your party into numbers to determine who gets targeted.
+
+![Example Chat Message](image-1.png)
