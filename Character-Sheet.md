@@ -42,6 +42,7 @@ The behavior roll mechanic is based on the random targeting ruleset found in Cor
    - Create new behaviors or toggle them to make them inactive.
    - **Active Behaviors**: Items added to the behavior roll.
    - **Inactive Behaviors**: Removed from the behavior roll.
+   - **Weight**: Higher numbers increase the likelihood of selecting this behavior.
 
 ### Adding Items to Behavior Roll
 
