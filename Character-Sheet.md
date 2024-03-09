@@ -45,14 +45,14 @@ The behavior roll mechanic is based on the random targeting ruleset found in Cor
 
 ### Adding Items to Behavior Roll
 
-![Add to Behavior Roll](image.png)
+![Add to Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/086566b9-baf0-481a-bc86-d299d34c6361)
 
 ### Triggering the Behavior Roll
 
-![Trigger Behavior Roll](image-1.png)
+![Trigger Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/f3c4ccb1-c301-4704-8d30-0ea89cd5d266)
 
 ### Chat Messages
 
 In the chat messsages tab, a randomized selected behavior and a target priority will appear. You can catagorize your party into numbers to determine who gets targeted.
 
-![Example Chat Message](image-1.png)
+![Example Chat Message](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/a15da73b-3b57-413c-8e9f-76e32b74c7cb)
