@@ -106,8 +106,12 @@ To edit current affinities with active effects:
 
 #### Global Damage Bonuses
 
-- Physical: `system.bonuses.damage.physical`
-- Magic: `system.bonuses.damage.magic`
+- Melee: `system.bonuses.damage.melee`
+- Ranged: `system.bonuses.damage.ranged`
+- Spell: `system.bonuses.damage.spell`
+
+#### Weapon Damage Bonuses
+
 - Arcane: `system.bonuses.damage.arcane`
 - Bow: `system.bonuses.damage.bow`
 - Brawling: `system.bonuses.damage.brawling`
