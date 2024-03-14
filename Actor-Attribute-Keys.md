@@ -126,8 +126,10 @@ To edit current affinities with active effects:
 #### Example: Granting "Ranged Weapon Mastery"
 
 This skill provides an SL bonus to all **range** weapons.
+When creating a skill, you can set an active effect for it.
 This is how you'd create the following active effect.
-![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/9f80da73-1ce6-4c24-99b3-266640fddb98)
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/5d344de6-c041-4441-993f-942018245e01)
+As you can see here, `@system.level.value` represents the skill's level.
 
 ### Character Specific Attributes
 
