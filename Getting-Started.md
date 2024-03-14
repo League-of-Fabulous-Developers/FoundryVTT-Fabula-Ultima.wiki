@@ -46,33 +46,40 @@ In both the character and NPC actor sheets, you can add clocks.
 
 ## Behavior Roll Mechanic
 
-The behavior roll mechanic is based on the random targeting ruleset found in Core Rulebook pg. 297.
+The behavior roll mechanic is a system based on the random targeting ruleset found in the Core Rulebook on page 297.
 
 ### Enabling Behavior Roll
 
+To enable the behavior roll feature, follow these steps:
+
 1. **Navigate to Configure Settings**.
-2. Under "Manage Behavior Roll", tick "Enable Behavior Roll?"
+2. Under "Manage Behavior Roll," tick "Enable Behavior Roll?"
 
 #### Setting Up
 
+Here's how to set up the behavior roll:
+
 1. Provide an input for "Total Party Members" to determine the number of players in the party for target priority.
-2. In the NPC Sheet a new Behavior tab will appear.
+2. In the NPC Sheet, a new Behavior tab will appear.
    - Create new behaviors or toggle them to make them inactive.
    - **Active Behaviors**: Items added to the behavior roll.
    - **Inactive Behaviors**: Removed from the behavior roll.
    - **Weight**: Higher numbers increase the likelihood of selecting this behavior.
 
-#### Adding Items to Behavior Roll
+3. Adding Items to Behavior Roll
 
 ![Add to Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/086566b9-baf0-481a-bc86-d299d34c6361)
 
-#### Triggering the Behavior Roll
+4. Triggering the Behavior Roll
 
 ![Trigger Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/f3c4ccb1-c301-4704-8d30-0ea89cd5d266)
 
-#### Chat Messages
+#### Usage
 
-In the chat messsages tab, a randomized selected behavior and a target priority will appear. You can catagorize your party into numbers to determine who gets targeted.
+After setting up, follow these steps to use the behavior roll:
+
+1. In the chat messages tab, a randomly selected behavior and a target priority will appear.
+2. You can categorize your party into numbers to determine who gets targeted.
 
 ![Example Chat Message](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/a15da73b-3b57-413c-8e9f-76e32b74c7cb)
 
