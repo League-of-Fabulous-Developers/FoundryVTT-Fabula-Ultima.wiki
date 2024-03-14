@@ -2,12 +2,20 @@ This is a the documentation for the unofficial Fabula Ultima game system for Fou
 
 # Contents
 
+## Getting Started
+
 - [Getting Started](Getting-Started)
+- [Migration Tutorial](Migration-Tutorial)
+- [Actor Sheet Preview](Actor-Sheet-Preview)
+- [Items Sheet Preview](Item-Sheet-Preview)
+
+## Advanced
+
 - [Actor Attribute Keys](Actor-Attribute-Keys)
 - [Item Attribute Keys](Item-Attribute-Keys)
 - [System Settings](System-Settings)
-- [Actor Sheet Preview](Actor-Sheet-Preview)
-- [Items Sheets](Items)
 
-### Migrate pre-existing world/older versions to new system
-- [Migration Tutorial](Migration-Tutorial)
+
+
+
+## Migrate pre-existing world/older versions to new system
