@@ -6,6 +6,8 @@ Welcome to ProjectFU! In this guide, we will go through the ins and outs of the 
 
 ## Performing a Group Check
 
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/485d4c65-3f69-48a7-813e-a8f18ab1e13f
+
 1. The leader initiates a "Group Check."
 2. A dialog menu will appear where you input the required rolls and Difficulty Level.
 3. A new chat message will show up; supporting characters will press the "Support Group Check" Button.
