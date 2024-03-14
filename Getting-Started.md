@@ -30,7 +30,7 @@ To apply damage to a character, first roll an attack or spell. Then, hover over 
 
 ## Creating Clocks
 
-<https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/59ebc47c-9665-4a50-bc9d-aa83ef1dc98f>
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/70b201ff-c9a0-46b4-9a1d-191aac3b9b67
 
 ![Clock Icon](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/ceb852b0-181e-4cee-8d02-5be195cfb9df)
 
