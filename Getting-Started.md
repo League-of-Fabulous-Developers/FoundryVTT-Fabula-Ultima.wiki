@@ -6,7 +6,7 @@ Welcome to ProjectFU! In this guide, we will go through the ins and outs of the 
 
 ## Performing a Group Check
 
-https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/485d4c65-3f69-48a7-813e-a8f18ab1e13f
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c0ff6916-eebe-4876-b17f-a732d0247691
 
 1. The leader initiates a "Group Check."
 2. A dialog menu will appear where you input the required rolls and Difficulty Level.
