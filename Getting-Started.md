@@ -78,6 +78,8 @@ In the chat messsages tab, a randomized selected behavior and a target priority 
 
 ## Performing a Study Roll
 
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c095f87b-0796-45a9-ac04-927a3f36f33d
+
 ![alt text](Foundry_Virtual_Tabletop_T259MavmOH.jpg)
 
 - **Player**
