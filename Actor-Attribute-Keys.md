@@ -77,7 +77,7 @@ Both Characters, Companions, NPCs share similar data structures.
 
 To edit current affinities with active effects:
 
-- Attribute Key: `system.resource.affinities.<key>.bonus`
+- Attribute Key: `system.affinities.<key>.bonus`
 - Choose `Override` under `Change Mode`
 - Adjust `Effect Value` to the desired affinity type value.
 
