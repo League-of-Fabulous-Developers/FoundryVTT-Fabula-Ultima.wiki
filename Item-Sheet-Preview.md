@@ -1,13 +1,13 @@
-# Actor Sheet Preview
+# Item Sheet Preview
 
 ## PC/NPC Sheet
 
-![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/245682d9-7785-4124-bd9f-4865344fac95)
+![Class_Skill_Sheet](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/0ae6993f-649f-4a51-8b42-adbd37b678b1)
 
 ## Items Section
 
-![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/0a245db7-b26c-43ef-8e7a-73c762bd639b)
+![Weapon_Armor_Sheet](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/0caa049f-78a5-45d6-be81-8c84db545346)
 
 ## Spells Section
 
-![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/82bc37fc-01a7-4e2c-9165-857a77a24cb9)
+![Spells](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/3c45148b-482b-462a-9c3e-8f049173826f)
