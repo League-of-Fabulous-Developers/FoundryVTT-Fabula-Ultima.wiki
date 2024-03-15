@@ -10,4 +10,4 @@
 
 ## Spells Section
 
-![Spells](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/3c45148b-482b-462a-9c3e-8f049173826f)
+![Spells](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/8c0f9fe4-c196-4919-8b64-7d876106bee3)
