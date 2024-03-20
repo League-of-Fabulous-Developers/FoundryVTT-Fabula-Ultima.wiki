@@ -23,10 +23,15 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
 
 ## Applying Damage
 
-![Foundry Virtual Tabletop](Foundry_Virtual_Tabletop_eL80NmuYFU.png)
-
-
 To apply damage to a character, first roll an attack or spell. Then, hover over the damage button in the chat message and click it. Before applying the damage, make sure to select the token and hold down the necessary modifier keys to choose the type of damage you want to apply.
+
+## Damage/Heal Commands
+
+https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/57fb5d00-c4c5-4964-9ff6-bd1d207eb175
+
+To add Damage or Restoration effects, use the following syntax: '@DMG[numeric affinity]' or '@HEAL[numeric hp/mp/ip]'.
+
+These effects can be drag and dropped either into your character sheet or your token in the scene canvas.
 
 ## Creating Clocks
 
