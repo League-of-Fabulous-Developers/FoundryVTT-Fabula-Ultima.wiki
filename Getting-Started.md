@@ -16,6 +16,8 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
 
 ## Setting up a Combat Encounter
 
+**Note:** To use the experimental combat initiative tracker go to game settings and enable [Enable Experimental Combat Tracker] setting.
+
 1. Follow the previous steps, except you will shift+click "Group Check."
 2. Compare the total result to the higher opponent's initiative score to determine which side wins initiative.
 3. In the scene canvas, select all actors you want to add to the encounter, right-click them, and select the "Toggle Combat State" icon.
