@@ -50,7 +50,7 @@ Both Characters, Companions, NPCs share similar data structures.
 
 #### Affinity
 
-- Physical: `system.affinities.phys`
+- Physical: `system.affinities.physical`
 - Air: `system.affinities.air`
 - Bolt: `system.affinities.bolt`
 - Dark: `system.affinities.dark`
