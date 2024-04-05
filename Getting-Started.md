@@ -104,3 +104,4 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
   - 2a. In the NPC sheet, click the magnifier icon.
   - 2b. Insert the results from step 1c.
   - 2c. A new journal entry will appear which will display all the necessary information from the studied NPC.
+- [New]: In the new Combat HUD, players can now double click the portrait to open the studied npc's journal entry.
