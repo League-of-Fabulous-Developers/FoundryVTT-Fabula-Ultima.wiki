@@ -28,9 +28,9 @@ Both Characters, Companions, NPCs share similar data structures.
 - MP Bonus: `system.resources.mp.bonus`
 - IP Current: `system.resources.ip.value`
 - IP Bonus: `system.resources.ip.bonus`
-- Initiative Bonus: `system.derived.init.bonus`
-- Defense Bonus: `system.derived.def.bonus`
-- Magic Defense Bonus: `system.derived.mdef.bonus`
+- Initiative Bonus: `system.derived.init.value`
+- Defense Bonus: `system.derived.def.value`
+- Magic Defense Bonus: `system.derived.mdef.value`
 - Fabula Points: `system.resources.fp.value`
 - Resource Points Name 1: `system.resources.rp1.name`
 - Resource Points Value 1: `system.resources.rp1.value`
@@ -44,9 +44,6 @@ Both Characters, Companions, NPCs share similar data structures.
 - HP Max*: `system.resources.hp.max`
 - MP Max*: `system.resources.mp.max`
 - IP Max*: `system.resources.ip.max`
-- Initiative Current*: `system.derived.init.value`
-- Defense Current*: `system.derived.def.value`
-- Magic Defense Current*: `system.derived.mdef.value`
 
 #### Affinity
 
