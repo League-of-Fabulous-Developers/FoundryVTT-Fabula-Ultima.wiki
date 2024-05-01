@@ -8,16 +8,13 @@ Determining the actor type can be accessed through: `actor.type`
 
 Both Characters, Companions, NPCs share similar data structures.
 
-(*) - Attributes cannot be edited and are not visible unless automation is turned off in system settings.
-
 ### Actor Attributes
 
 #### Main Stat Attributes
 
 - Replace `<key>` with one of the following: `dex, ins, mig, wlp`
   - Base: `system.attributes.<key>.base`
-  - Current*: `system.attributes.<key>.current`
-  - Bonus: `system.attributes.<key>.bonus`
+  - Current: `system.attributes.<key>.current`
 
 #### Resource Attributes
 
@@ -39,11 +36,11 @@ Both Characters, Companions, NPCs share similar data structures.
 - Resource Points Name 3: `system.resources.rp3.name`
 - Resource Points Value 3: `system.resources.rp3.value`
 
-#### Derived Stats*
+#### Derived Stats
 
-- HP Max*: `system.resources.hp.max`
-- MP Max*: `system.resources.mp.max`
-- IP Max*: `system.resources.ip.max`
+- HP Max: `system.resources.hp.max`
+- MP Max: `system.resources.mp.max`
+- IP Max: `system.resources.ip.max`
 
 #### Affinity
 
@@ -70,13 +67,19 @@ Both Characters, Companions, NPCs share similar data structures.
 
 - (Global) Base affinities: `system.affinities.<key>.base`
 - Current affinities*: `system.affinities.<key>.current`
-- Modifier: `system.affinities.<key>.bonus`
 
-To edit current affinities with active effects:
+To override the current affinity with active effects:
 
-- Attribute Key: `system.affinities.<key>.bonus`
+- Attribute Key: `system.affinities.<key>.current`
 - Choose `Override` under `Change Mode`
 - Adjust `Effect Value` to the desired affinity type value.
+
+Upgrading Affinity/Grant Resistance:
+
+- Attribute Key: `system.affinities.<key>`
+- Choose `Override` under `Change Mode`
+- Change `Effect Value` to `upgrade`
+- It'll upgrade it in the following order: Vulnerable < Normal < Resistance
 
 #### Global Accuracy Bonuses
 
@@ -128,25 +131,18 @@ This is how you'd create the following active effect.
 ![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/5d344de6-c041-4441-993f-942018245e01)
 As you can see here, `@system.level.value` represents the skill's level.
 
+[Note]: Arithmetic Operations are now supported. Example: `@system.level.value + 5` or `2 + (@system.level.value * 2)`
+
 ### Character Specific Attributes
 
 #### Character Statistics
 
 - Current Zenit: `resources.zenit.value`
 - Current Experience: `system.resources.exp.value`
-- Identity: `system.resources.identity.value`
-- Pronouns: `system.resources.pronouns.value`
-- Theme: `system.resources.theme.value`
-- Origin: `system.resources.origin.value`
-
-#### Bonds
-
-- Replace `<key>` with one of the numbers [0, 1, 2, 3, 4, 5] corresponding to the bond you wish to modify within the list.
-  - Bond Name: `system.resources.bonds.<key>.name`
-  - Admiration/Inferiority: `system.resources.bonds.<key>.admInf`
-  - Inferiority/Mistrust: `system.resources.bonds.<key>.loyMis`
-  - Affection/Hatred: `system.resources.bonds.<key>.affHat`
-  - Strength: `system.resources.bonds.<key>.strength`
+- Identity: `system.resources.identity.name`
+- Pronouns: `system.resources.pronouns.name`
+- Theme: `system.resources.theme.name`
+- Origin: `system.resources.origin.name`
 
 ### NPC Specific Attributes
 
