@@ -105,3 +105,21 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
   - 2b. Insert the results from step 1c.
   - 2c. A new journal entry will appear which will display all the necessary information from the studied NPC.
 - **[New]:** In the new Combat HUD, players can now double click the portrait to open the studied npc's journal entry.
+
+## Drag & Drop Effects Guide
+
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/e7b4e66e-53aa-4d52-9b60-f94e0a4a6d79)
+
+With the new Custom Active Effect GUI available in V2.3.7+, you will be able to create custom effects that you could drag and drop into character sheets/tokens.
+
+
+**Note:**  In this example I'll be showing you how to create Elemental Shroud.
+
+1. Under description, open editor, navigate to the icon "ProjectFU Text Commands" and click Active Effect.
+2. Under Effect Type dropdown select "Guided Effect Creation".
+3. Set a name and icon, in this case type "Air Resistance".
+4. Click "Changes+" then select "Grant Resistance", then select "Air" for Damage Type.
+5. Repeat these steps for each
+
+
+
