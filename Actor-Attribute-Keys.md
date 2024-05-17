@@ -2,6 +2,8 @@
 
 These attribute keys are useful for Active Effects, macros, and anything else that interacts with the Foundry Virtual Tabletop API.
 
+You can also visit our Active Effect Google
+
 ## Characters and NPCs
 
 Determining the actor type can be accessed through: `actor.type`
@@ -16,18 +18,24 @@ Both Characters, Companions, NPCs share similar data structures.
   - Base: `system.attributes.<key>.base`
   - Current: `system.attributes.<key>.current`
 
+Example: Improve/Reduce Attribute
+
+- Attribute Key: `system.attributes.<key>`
+- Choose `Custom` under `Change Mode`
+- Change `Effect Value` to `upgrade` | `downgrade`
+
 #### Resource Attributes
 
 - Level: `system.level.value`
 - HP Current: `system.resources.hp.value`
 - HP Bonus: `system.resources.hp.bonus`
+- HP Max: `system.resources.hp.max`
 - MP Current: `system.resources.mp.value`
 - MP Bonus: `system.resources.mp.bonus`
+- MP Max: `system.resources.mp.max`
 - IP Current: `system.resources.ip.value`
 - IP Bonus: `system.resources.ip.bonus`
-- Initiative Bonus: `system.derived.init.value`
-- Defense Bonus: `system.derived.def.value`
-- Magic Defense Bonus: `system.derived.mdef.value`
+- IP Max: `system.resources.ip.max`
 - Fabula Points: `system.resources.fp.value`
 - Resource Points Name 1: `system.resources.rp1.name`
 - Resource Points Value 1: `system.resources.rp1.value`
@@ -38,9 +46,21 @@ Both Characters, Companions, NPCs share similar data structures.
 
 #### Derived Stats
 
-- HP Max: `system.resources.hp.max`
-- MP Max: `system.resources.mp.max`
-- IP Max: `system.resources.ip.max`
+- Initiative Bonus: `system.derived.init.bonus`
+- Defense Bonus: `system.derived.def.bonus`
+- Magic Defense Bonus: `system.derived.mdef.bonus`
+
+Example: Increase Defense/Magic Defense by X
+
+- Attribute Key: `system.derived.<key>.bonus`
+- Choose `Upgrade` under `Change Mode`
+- Change `Effect Value` to `2` for +2 bonus DEF
+
+Example: Improve/Reduce Defense/Magic Defense to X
+
+- Attribute Key: `system.derived.<key>.value`
+- Choose `Upgrade` under `Change Mode` | `Downgrade` under `Change Mode`
+- Change `Effect Value` to `12` for 12 DEF | `Effect Value` to `4` for 4 DEF
 
 #### Affinity
 
@@ -61,12 +81,11 @@ Both Characters, Companions, NPCs share similar data structures.
 - Resistance = `1`
 - Immunity = `2`
 - Absorption = `3`
-- Repulsion = `4`
 
 #### Example: Editing Affinities
 
 - (Global) Base affinities: `system.affinities.<key>.base`
-- Current affinities*: `system.affinities.<key>.current`
+- Current affinities: `system.affinities.<key>.current`
 
 To override the current affinity with active effects:
 
@@ -74,12 +93,23 @@ To override the current affinity with active effects:
 - Choose `Override` under `Change Mode`
 - Adjust `Effect Value` to the desired affinity type value.
 
-Upgrading Affinity/Grant Resistance:
+Example: Apply Vulnerability
 
-- Attribute Key: `system.affinities.<key>`
-- Choose `Override` under `Change Mode`
+- Attribute Key: `system.affinities.<key>.current`
+- Choose `Custom` under `Change Mode`
+- Change `Effect Value` to `downgrade`
+
+Example: Grant Resistance
+
+- Attribute Key: `system.affinities.<key>.current`
+- Choose `Custom` under `Change Mode`
 - Change `Effect Value` to `upgrade`
-- It'll upgrade it in the following order: Vulnerable < Normal < Resistance
+
+Example: Grant Immunity/Absorption
+
+- Attribute Key: `system.affinities.<key>.current`
+- Choose `Upgrade` under `Change Mode`
+- Change `Effect Value` to `2` for Immunity | `3` for Absorption
 
 #### Global Accuracy Bonuses
 
