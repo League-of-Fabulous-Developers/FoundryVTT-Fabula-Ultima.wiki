@@ -2,7 +2,7 @@
 
 These attribute keys are useful for Active Effects, macros, and anything else that interacts with the Foundry Virtual Tabletop API.
 
-You can also visit our Active Effect Google
+You can also visit our [Active Effect Google Sheet](https://docs.google.com/spreadsheets/d/1uNgG9rzaOUVfwUasznqKRYiVsMUpmfysoYFkXQWwTyg/edit#gid=0) for pre-made active effects.
 
 ## Characters and NPCs
 
