@@ -46,6 +46,7 @@ Example: Improve/Reduce Attribute
 
 #### Derived Stats
 
+- Initiative Value: `system.derived.init.value`
 - Initiative Bonus: `system.derived.init.bonus`
 - Defense Bonus: `system.derived.def.bonus`
 - Magic Defense Bonus: `system.derived.mdef.bonus`
