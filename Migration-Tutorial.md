@@ -85,7 +85,7 @@ It should then import the edited world - HOPEFULLY making it compatible to use w
 
 # Techno Fantasy Migration
 
-Following the international release of Techno Fantasy, we have migrated Class Features from the [Playtest Module](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest) over to the system. Following System Update V2.3.7 and up, a class feature migration dialog will popup prompting you to migrate your techno fantasy data.
+Following the international release of Techno Fantasy, we have migrated Class Features from the [Playtest Module](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest) over to the system. Following System Update >[V2.3.7](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/releases/tag/2.3.7-beta.4) & Playtest Module Update >[v2.3.7-alpha.1](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest/releases/tag/v2.3.7-alpha.1), a class feature migration dialog will popup prompting you to migrate your techno fantasy data.
 
 > [!IMPORTANT]
 > The following features will be migrated:
