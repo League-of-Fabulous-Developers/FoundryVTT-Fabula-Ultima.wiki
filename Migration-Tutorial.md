@@ -82,4 +82,30 @@ Lastly, you'll just need to choose ZIP from the top options, browse to the newly
 
 It should then import the edited world - HOPEFULLY making it compatible to use with the new system.
 
+
 # Techno Fantasy Migration
+
+Following the international release of Techno Fantasy, we have migrated Class Features from the [Playtest Module](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest) over to the system. Following System Update V2.3.7 and up, a class feature migration dialog will popup prompting you to migrate your techno fantasy data.
+
+> [!IMPORTANT]
+> The following features will be migrated:
+> * Psychic Gift
+> * Therioform
+> * Vehicle
+> * Armor Module
+> * Weapon Module
+> * Support Module
+>
+> Items or Actors in compendium that contain the above features will require a few extra steps
+
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/bfa358a2-dadc-4155-bb0a-7f095fb91ac5)
+
+1. Navigate to your compendium tab
+2. Search for the affected compendiums, right click and select "Toggle Edit Lock"
+3. A dialog prompting you to unlock compendium, press "Yes".
+
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/5cc22fc5-032a-4b98-9068-4743321f90e8)
+
+Back to "Class Feature Migration" dialog, when all the affected compendiums are unlocked, you can now start migration.
+
+![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c1502ad6-9db3-4b45-9931-18487a4feffa)
