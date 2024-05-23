@@ -106,6 +106,4 @@ Following the international release of Techno Fantasy, we have migrated Class Fe
 
 ![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/5cc22fc5-032a-4b98-9068-4743321f90e8)
 
-Back to "Class Feature Migration" dialog, when all the affected compendiums are unlocked, you can now start migration.
-
-![image](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c1502ad6-9db3-4b45-9931-18487a4feffa)
+Back to "Class Feature Migration" dialog, when all the affected compendiums are unlocked, you can now start migration. Press "Yes".
