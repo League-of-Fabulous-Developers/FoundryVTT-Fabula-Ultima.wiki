@@ -96,13 +96,13 @@ To override the current affinity with active effects:
 
 Example: Apply Vulnerability
 
-- Attribute Key: `system.affinities.<key>.current`
+- Attribute Key: `system.affinities.<key>`
 - Choose `Custom` under `Change Mode`
 - Change `Effect Value` to `downgrade`
 
 Example: Grant Resistance
 
-- Attribute Key: `system.affinities.<key>.current`
+- Attribute Key: `system.affinities.<key>`
 - Choose `Custom` under `Change Mode`
 - Change `Effect Value` to `upgrade`
 
