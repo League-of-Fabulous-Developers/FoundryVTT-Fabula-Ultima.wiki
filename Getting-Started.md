@@ -31,9 +31,9 @@ To apply damage to a character, first roll an attack or spell. Then, hover over 
 
 https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/57fb5d00-c4c5-4964-9ff6-bd1d207eb175
 
-To add Damage or Restoration effects, use the following syntax: '@DMG[numeric affinity]' or '@HEAL[numeric hp/mp/ip]'.
+To add Damage or Restoration effects, use the following syntax: '@DMG[numeric affinity]' or '@HEAL[numeric hp/mp/ip]'. These are commands, you can enter them in the description of an item/actor or in the chat message box. A button with an inline effect will appear.
 
-These effects can be drag and dropped either into your character sheet or your token in the scene canvas.
+These effects can clicked (which will apply to current selected actors) or be drag and dropped either into a character sheet or a token in the scene canvas.
 
 ## Creating Clocks
 
