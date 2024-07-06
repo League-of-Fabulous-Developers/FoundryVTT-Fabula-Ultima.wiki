@@ -10,6 +10,8 @@ Checks V2 splits the execution of a Check into three phases, each with a corresp
 * Processing (`projectfu.processCheck`): Processing the results after the dice are rolled
 * Rendering (`projectfu.renderCheck`): Assembling different templates and rendering HTML into the final ChatMessage
 
+For an example of use see [Checks V2 by Example](Checks-V2-by-Example)
+
 ## ChecksV2 Common Types
 
 ```typescript
