@@ -8,6 +8,7 @@ This is a the documentation for the unofficial Fabula Ultima game system for Fou
 - [Migration Tutorial](Migration-Tutorial)
 - [Actor Sheet Preview](Actor-Sheet-Preview)
 - [Items Sheet Preview](Item-Sheet-Preview)
+- [Supported Modules](Supported-Modules)
 
 ## Advanced
 
