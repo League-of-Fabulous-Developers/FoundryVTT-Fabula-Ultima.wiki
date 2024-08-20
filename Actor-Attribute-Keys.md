@@ -112,6 +112,27 @@ Example: Grant Immunity/Absorption
 - Choose `Upgrade` under `Change Mode`
 - Change `Effect Value` to `2` for Immunity | `3` for Absorption
 
+#### Status Effect Immunities (Available in V2.4.0+)
+
+- Attribute Key: `system.immunities.<key>.base`
+
+#### Immunity Types
+
+- slow | dazed | weak | shaken | enraged | poisoned
+
+Example: Grant Status Effect Immunity
+
+- Attribute Key: `system.immunities.<key>.base`
+- Choose `Override` under `Change Mode`
+- Change `Effect Value` to `true`
+
+
+Replace <key> the the following:
+
+Change Mode: Override
+Effect Value: true 
+
+
 #### Global Accuracy Bonuses
 
 - Accuracy Check: `system.bonuses.accuracy.accuracyCheck`
