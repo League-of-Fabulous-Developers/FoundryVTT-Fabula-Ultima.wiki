@@ -25,7 +25,7 @@ Source: `system.source.value`
 - Primary Attribute: `system.attributes.primary.value`
 - Secondary Attribute: `system.attributes.secondary.value`
 - Accuracy Bonus: `system.accuracy.value`
-- Target DEF/MDEF:  `system.defense` Accepts `def` | `mdef`
+- Target DEF/MDEF:  `system.defense` Value `def` | `mdef`
 - Damage Type: `system.damageType.value`
 - Damage Bonus: `system.damage.value`
 - Martial: `system.isMartial.value`
@@ -71,7 +71,7 @@ Source: `system.source.value`
 - Primary Attribute: `system.rollInfo.attributes.primary.value`
 - Secondary Attribute: `item.system.rollInfo.attributes.secondary.value`
 - Accuracy Bonus: `system.accuracy.value`
-- Target DEF/MDEF:  `system.defense` Accepts `def` | `mdef`
+- Target DEF/MDEF:  `system.defense` Value `def` | `mdef`
 - Has Roll?: `system.hasRoll.value`
 - Has Damage?: `system.rollInfo.damage.hasDamage.value`
 - Damage Type: `system.rollInfo.damage.type.value`
