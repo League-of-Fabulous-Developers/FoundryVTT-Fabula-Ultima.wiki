@@ -63,6 +63,20 @@ Source: `system.source.value`
 
 ### Spell
 
+- Duration: `system.duration.value`
+- Target: `system.target.value`
+- Max Target: `system.maxTargets.value`
+- Mp Cost: `system.mpCost.value`
+- Opportunity: `system.opportunity`
+- Primary Attribute: `system.rollInfo.attributes.primary.value`
+- Secondary Attribute: `item.system.rollInfo.attributes.secondary.value`
+- Accuracy Bonus: `system.accuracy.value`
+- Target DEF/MDEF:  `system.defense`
+- Has Roll?: `system.hasRoll.value`
+- Has Damage?: `system.rollInfo.damage.hasDamage.value`
+- Damage Type: `system.rollInfo.damage.type.value`
+- Damage Bonus: `system.rollInfo.damage.value`
+
 ### MiscAbility or "Features"
 
 ## Character Specific Items
