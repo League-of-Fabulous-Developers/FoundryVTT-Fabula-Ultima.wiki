@@ -10,7 +10,7 @@ Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module
 Manifest URL: `https://github.com/Element-Re/fu-roll-enhancements/releases/latest/download/module.json`
 
 **[Lookfar - GM Assistant](https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant):** A system agnostic module with a built in travel roll helper (Outdated)
-**[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module.
+- **[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module.
 Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
 
 **[Token Action HUD for PFU](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)**: A token action hud support module for the ProjectFU system, Token Action HUD Core is required..
