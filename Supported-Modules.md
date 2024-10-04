@@ -9,13 +9,18 @@ Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module
 **[FU Roll Enhancements](https://github.com/Element-Re/fu-roll-enhancements):** Improves the experience when rolling items.  Features Intelligent Random Auto Targeting, Auto Spend Resources, and Experimental Item Macro Support.
 Manifest URL: `https://github.com/Element-Re/fu-roll-enhancements/releases/latest/download/module.json`
 
-**[Lookfar - GM Assistant](https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant):**
- A system agnostic module with a built in travel roll helper
-Manifest URL: `https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant/releases/latest/download/module.json`
-Fork URL: `https://github.com/spyrella/lfd-lookfar-gm-assistant/releases/download/0.9.4/module.json`
+**[Lookfar - GM Assistant](https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant):** A system agnostic module with a built in travel roll helper (Outdated)
+**[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module.
+Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
 
-**[Token Action HUD for PFU](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)**: Not fully functional yet.
+**[Token Action HUD for PFU](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)**: A token action hud support module for the ProjectFU system, Token Action HUD Core is required..
 Manifest URL: `https://github.com/League-of-Fabulous-Developers/token-action-hud-fu/releases/latest/download/module.json`
 
 **[FabulaEffect](https://github.com/Christopher-R-Perkins/FabulaEffect)**: This module is intended to extend the Effect formulas.
 Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEffect/master/Source/module.json`
+
+**[ProjectFU Theme](https://github.com/Element-Re/projectfu-theme/)**: A theme module that tries to capture the theme of the book, while taking design inspirations from a few jrpgs.
+Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/download/module.json`
+
+**[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module.
+Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
