@@ -71,7 +71,6 @@ Source: `system.source.value`
 - Primary Attribute: `system.rollInfo.attributes.primary.value`
 - Secondary Attribute: `item.system.rollInfo.attributes.secondary.value`
 - Accuracy Bonus: `system.rollInfo.accuracy.value`
-- Target DEF/MDEF:  `system.defense` Value `def` | `mdef`
 - Has Roll?: `system.hasRoll.value`
 - Has Damage?: `system.rollInfo.damage.hasDamage.value`
 - Damage Type: `system.rollInfo.damage.type.value`
