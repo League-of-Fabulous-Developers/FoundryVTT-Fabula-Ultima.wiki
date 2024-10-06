@@ -1,4 +1,4 @@
-**Officially supported modules**
+**Supported modules**
 
 **[ProjectFU Playtest Support](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest):** This module aims to add support for classes and features that were present in playtest documents. As a secondary goal, it is also intended as a showcase for how developers can integrate with the core ProjectFU system.
 Manifest URL: `https://github.com/League-of-Fabulous-Developers/ProjectFU-Playtest/releases/latest/download/module.json`
