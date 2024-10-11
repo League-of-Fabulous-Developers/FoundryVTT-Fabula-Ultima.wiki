@@ -25,6 +25,9 @@ Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/dow
 **[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module.
 Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
 
+**[Quick NPC Wizard](https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs)**: This module strives to implement the Creature Quick Assembly Rules from the preview document / the upcoming "Bestiary" in an easy to use fashion. The wizard is accessible from the ProjectFU scene controls and the Actors tab.
+Manifest URL: `https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs/releases/latest/download/module.json`
+
 **Cool Macros**
 
 **[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  * This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers.
