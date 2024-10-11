@@ -6,7 +6,7 @@
 ***
 
 **[FU Parser](https://github.com/xeqi/fu-parser):** An importer module. It imports legitimate english watermarked pdfs into foundry and also functions as a [fultimator](https://fabula-ultima-helper.web.app/) importer.
-Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module.json`
 
 ***
 
@@ -17,12 +17,12 @@ Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module
 
 **[Lookfar - GM Assistant](https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant):** A system agnostic module with a built in travel roll helper (Outdated)
 - **[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module. This is straight forward, it provides roll tables for travel roll to help branch out ideas.
-Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
+>Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
 
 ***
 
 **[Token Action HUD for PFU](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)**: A token action hud support module for the ProjectFU system, [Token Action HUD Core](https://github.com/Larkinabout/fvtt-token-action-hud-core) is required.
-Manifest URL: `https://github.com/League-of-Fabulous-Developers/token-action-hud-fu/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/League-of-Fabulous-Developers/token-action-hud-fu/releases/latest/download/module.json`
 
 ***
 
@@ -32,17 +32,17 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 ***
 
 **[ProjectFU Theme](https://github.com/Element-Re/projectfu-theme/)**: A theme module that tries to capture the theme of the book, while taking design inspirations from a few jrpgs.
-Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/download/module.json`
 
 ***
 
 **[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module.
-Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
 
 ***
 
 **[Quick NPC Wizard](https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs)**: This module strives to implement the Creature Quick Assembly Rules from the preview document / the upcoming "Bestiary" in an easy to use fashion. The wizard is accessible from the ProjectFU scene controls and the Actors tab.
-Manifest URL: `https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs/releases/latest/download/module.json`
 
 ***
 
