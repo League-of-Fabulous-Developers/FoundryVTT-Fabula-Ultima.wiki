@@ -1,7 +1,7 @@
 **Supported modules**
 
 **[ProjectFU Playtest Support](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest):** This module aims to add support for classes and features that were present in playtest documents (Ex: sheet templates for nature fantasy/rework). Do note it only contains template sheets for inputting data, not the actual content itself. As a secondary goal, it is also intended as a showcase for how developers can integrate with the core ProjectFU system.
-Manifest URL: `https://github.com/League-of-Fabulous-Developers/ProjectFU-Playtest/releases/latest/download/module.json`
+> Manifest URL: `https://github.com/League-of-Fabulous-Developers/ProjectFU-Playtest/releases/latest/download/module.json`
 
 **[FU Parser](https://github.com/xeqi/fu-parser):** An importer module. It imports legitimate english watermarked pdfs into foundry and also functions as a [fultimator](https://fabula-ultima-helper.web.app/) importer.
 Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module.json`
