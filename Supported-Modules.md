@@ -24,3 +24,7 @@ Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/dow
 
 **[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module.
 Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
+
+**Cool Macros**
+
+**[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  * This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers.
