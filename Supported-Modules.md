@@ -1,4 +1,4 @@
-**Supported modules**
+## Main Team Supported modules
 
 **[ProjectFU Playtest Support](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest):** This module aims to add support for classes and features that were present in playtest documents (Ex: sheet templates for nature fantasy/rework). Do note it only contains template sheets for inputting data, not the actual content itself. As a secondary goal, it is also intended as a showcase for how developers can integrate with the core ProjectFU system.
 > Manifest URL: `https://github.com/League-of-Fabulous-Developers/ProjectFU-Playtest/releases/latest/download/module.json`
@@ -10,6 +10,18 @@
 
 ***
 
+**[Token Action HUD for PFU](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)**: A token action hud support module for the ProjectFU system, [Token Action HUD Core](https://github.com/Larkinabout/fvtt-token-action-hud-core) is required.
+>Manifest URL: `https://github.com/League-of-Fabulous-Developers/token-action-hud-fu/releases/latest/download/module.json`
+
+***
+
+**[Quick NPC Wizard](https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs)**: This module strives to implement the Creature Quick Assembly Rules from the preview document / the upcoming "Bestiary" in an easy to use fashion. The wizard is accessible from the ProjectFU scene controls and the Actors tab.
+>Manifest URL: `https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs/releases/latest/download/module.json`
+
+***
+
+## Community Supported modules
+
 **[FU Roll Enhancements](https://github.com/Element-Re/fu-roll-enhancements):** Improves the experience when rolling items. Features Intelligent Random Auto Targeting, Auto Spend Resources, and Experimental Item Macro Support.
 > Manifest URL: `https://github.com/Element-Re/fu-roll-enhancements/releases/latest/download/module.json`
 
@@ -18,11 +30,6 @@
 **[Lookfar - GM Assistant](https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant):** A system agnostic module with a built in travel roll helper (Outdated)
 - **[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module. This is straight forward, it provides roll tables for travel roll to help branch out ideas.
 >Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
-
-***
-
-**[Token Action HUD for PFU](https://github.com/League-of-Fabulous-Developers/token-action-hud-fu)**: A token action hud support module for the ProjectFU system, [Token Action HUD Core](https://github.com/Larkinabout/fvtt-token-action-hud-core) is required.
->Manifest URL: `https://github.com/League-of-Fabulous-Developers/token-action-hud-fu/releases/latest/download/module.json`
 
 ***
 
@@ -41,11 +48,6 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 
 ***
 
-**[Quick NPC Wizard](https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs)**: This module strives to implement the Creature Quick Assembly Rules from the preview document / the upcoming "Bestiary" in an easy to use fashion. The wizard is accessible from the ProjectFU scene controls and the Actors tab.
->Manifest URL: `https://github.com/League-of-Fabulous-Developers/fabula-ultima-quick-npcs/releases/latest/download/module.json`
-
-***
-
-**Cool Macros**
+## Cool Macros
 
 **[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  * This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers.
