@@ -1,13 +1,13 @@
 # Item Sheet Preview
 
-## PC/NPC Sheet
+## Class/Skill Sheet
 
-![Class_Skill_Sheet](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/0ae6993f-649f-4a51-8b42-adbd37b678b1)
+![image](https://github.com/user-attachments/assets/64b53d7d-aa63-4285-820c-ff4f7205c835)
 
-## Items Section
+## Equipment Sheet
 
-![Weapon_Armor_Sheet](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/0caa049f-78a5-45d6-be81-8c84db545346)
+![image](https://github.com/user-attachments/assets/64235dfc-fcdc-4236-9319-8288aa8e811f)
 
-## Spells Section
+## Spell Sheet
 
-![Spells](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/8c0f9fe4-c196-4919-8b64-7d876106bee3)
+![image](https://github.com/user-attachments/assets/2ff03e3a-30fa-44e2-ba6e-9c1ccb04916e)
