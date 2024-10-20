@@ -2,7 +2,7 @@
 
 ## PC/NPC Sheet
 
-![image](https://github.com/user-attachments/assets/e327a39d-cc31-4c38-af94-eb2ebc3fe91f)
+![image](https://github.com/user-attachments/assets/be988378-d111-432c-bbe6-b07f97a09fef)
 
 ## Items Section
 
