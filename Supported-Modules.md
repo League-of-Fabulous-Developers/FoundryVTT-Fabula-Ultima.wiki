@@ -43,6 +43,11 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 
 ***
 
+**[Battle Transitions](https://github.com/Unarekin/FoundryVTT-Battle-Transitions)**: This module will add some transition effects that can be triggered as part of activating a scene either via code/macro, the navigation bar context menu, or automatically when the scene is activated.
+>Manifest URL: `https://github.com/Unarekin/FoundryVTT-Battle-Transitions/releases/latest/download/module.json`
+
+***
+
 **[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module.
 >Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
 
