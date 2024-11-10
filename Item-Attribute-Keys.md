@@ -9,7 +9,10 @@ Determining the item type can be accessed through: `item.type`
 (*) - Attributes cannot be edited and are not visible unless automation is turned off in system settings.
 
 > [!WARNING]
-> Quality field will be removed at a later patch in favor of creating qualities via active effects
+> Quality/Opportunity field will be removed at a later patch in favor of creating qualities/opportunities via active effects
+
+> [!WARNING]
+> Dual Shield will be removed in a later patch in favor of equipping twin shield in the phantom/aux equipment slot, and equipping two shields in main and off hand respectively.
 
 ## Agnostic Items
 Description {string}: `system.description`
@@ -38,52 +41,75 @@ Source {string}: `system.source.value`
 - Magical Defense {number}: `system.mdef.value`
 - Initiative {number}: `system.init.value`
 - Quality* {string}: `system.quality.value`
-- Coste {number}: `system.cost.value`
-- Martiale {number}: `system.isMartial.value`
-
-> [!WARNING]
-> Dual Shield will be removed in a later patch in favor of equipping twin shield in the phantom/aux equipment slot, and equipping two shields in main and off hand respectively.
-
+- Cost {number}: `system.cost.value`
+- Martial {number}: `system.isMartial.value`
 - Dual Shield* {boolean}: `system.isDualShield.value`
 
 ### Armor
-- Primary Attribute: `system.attributes.primary.value`
-- Defense: `system.def.value`
-- Secondary Attribute: `system.attributes.secondary.value`
-- Magical Defense: `system.mdef.value`
-- Initiative: `system.init.value`
-- Quality: `system.quality.value`
-- Cost: `system.cost.value`
-- Martial: `system.isMartial.value`
+- Defense {number}: `system.def.value`
+- Magical Defense {number}: `system.mdef.value`
+- Initiative {number}: `system.init.value`
+- Quality* {string}: `system.quality.value`
+- Cost {number}: `system.cost.value`
+- Martial {boolean}: `system.isMartial.value`
 
 ### Accessory
-- Defense: `system.def.value`
-- Magical Defense: `system.mdef.value`
-- Initiative: `system.init.value`
-- Quality: `system.quality.value`
-- Cost: `system.cost.value`
+- Defense {number}: `system.def.value`
+- Magical Defense {number}: `system.mdef.value`
+- Initiative {number} {number}: `system.init.value`
+- Quality* {string}: `system.quality.value`
+- Cost {number}: `system.cost.value`
 
 ### Treasure
-- Cost: `system.cost.value`
-- Quantity: `system.quantity.value`
-- Origin: `system.origin.value`
+- Cost {number}: `system.cost.value`
+- Quantity {number}: `system.quantity.value`
+- Origin {'treasure', 'material', 'artifact'}: `system.origin.value`
 
 ### Spell
 
-- Duration: `system.duration.value`
-- Target: `system.target.value`
-- Max Target: `system.maxTargets.value`
-- Mp Cost: `system.mpCost.value`
-- Opportunity: `system.opportunity`
-- Primary Attribute: `system.rollInfo.attributes.primary.value`
-- Secondary Attribute: `item.system.rollInfo.attributes.secondary.value`
-- Accuracy Bonus: `system.rollInfo.accuracy.value`
-- Has Roll?: `system.hasRoll.value`
-- Has Damage?: `system.rollInfo.damage.hasDamage.value`
-- Damage Type: `system.rollInfo.damage.type.value`
-- Damage Bonus: `system.rollInfo.damage.value`
+> [!NOTE]
+> In the future we hope to rework spells to better improve automation, this includes turning mp cost field into an integer, having a dropdown for target field.
+
+- Duration {string}: `system.duration.value`
+- Target {string}: `system.target.value`
+- Max Target {number}: `system.maxTargets.value`
+- Mp Cost* {string}: `system.mpCost.value`
+- Opportunity* {string} : `system.opportunity`
+- Primary Attribute {'dex', 'ins', 'mig', 'wlp'}: `system.rollInfo.attributes.primary.value`
+- Secondary Attribute {'dex', 'ins', 'mig', 'wlp'}: `item.system.rollInfo.attributes.secondary.value`
+- Accuracy Bonus {number}: `system.rollInfo.accuracy.value`
+- Has Roll? {boolean}: `system.hasRoll.value`
+- Has Damage? {boolean}: `system.rollInfo.damage.hasDamage.value`
+- Damage Type {'physical', 'air', 'bolt', 'dark', 'earth', 'fire', 'ice', 'light', 'poison', 'untyped'}: `system.rollInfo.damage.type.lue`
+- Damage Bonus {number}: `system.rollInfo.damage.value`
 
 ### MiscAbility or "Features"
+* {string} subtype.value
+* {string} summary.value
+* {string} description
+* {boolean} isFavored.value
+* {boolean} showTitleCard.value
+* {boolean} isMartial.value
+* {string} opportunity
+* {UseWeaponDataModel} useWeapon
+* {ItemAttributesDataModel} attributes
+* {number} accuracy.value
+* {Defense} defense
+* {DamageDataModel} damage
+* {ImprovisedDamageDataModel} impdamage
+* {boolean} isBehavior.value
+* {number} weight.value
+* {boolean} hasClock.value
+* {boolean} hasResource.value
+* {ProgressDataModel} progress
+* {string} source.value
+* {UseWeaponDataModel} rollInfo.useWeapon
+* {ItemAttributesDataModel} rollInfo.attributes
+* {number} rollInfo.accuracy.value
+* {DamageDataModel} rollInfo.damage
+* {boolean} isOffensive.value
+* {boolean} hasRoll.value
+
 
 ## Character Specific Items
 
