@@ -26,30 +26,36 @@ Example: Improve/Reduce Attribute
 
 #### Resource Attributes
 
-- Level: `system.level.value`
-- HP Current: `system.resources.hp.value`
-- HP Bonus: `system.resources.hp.bonus`
-- HP Max: `system.resources.hp.max`
-- MP Current: `system.resources.mp.value`
-- MP Bonus: `system.resources.mp.bonus`
-- MP Max: `system.resources.mp.max`
-- IP Current: `system.resources.ip.value`
-- IP Bonus: `system.resources.ip.bonus`
-- IP Max: `system.resources.ip.max`
-- Fabula Points: `system.resources.fp.value`
-- Resource Points Name 1: `system.resources.rp1.name`
-- Resource Points Value 1: `system.resources.rp1.value`
-- Resource Points Name 2: `system.resources.rp2.name`
-- Resource Points Value 2: `system.resources.rp2.value`
-- Resource Points Name 3: `system.resources.rp3.name`
-- Resource Points Value 3: `system.resources.rp3.value`
+- Level {number}: `system.level.value`
+- HP Max {number}: `system.resources.hp.max`
+- HP Current {number}: `system.resources.hp.value`
+- HP Bonus {number}: `system.resources.hp.bonus`
+- MP Max {number}: `system.resources.mp.max`
+- MP Current {number}: `system.resources.mp.value`
+- MP Bonus {number}: `system.resources.mp.bonus`
+- IP Max {number}: `system.resources.ip.max`
+- IP Current {number}: `system.resources.ip.value`
+- IP Bonus {number}: `system.resources.ip.bonus`
+- Fabula Points {number}: `system.resources.fp.value`
+
+> [!WARNING]
+> Resource Points will be removed from the system in favor of creating them via miscAbility items.
+
+- Resource Points Name 1 {string}: `system.resources.rp1.name`
+- Resource Points Value 1 {number}: `system.resources.rp1.value`
+- Resource Points Name 2 {string}: `system.resources.rp2.name`
+- Resource Points Value 2 {number}: `system.resources.rp2.value`
+- Resource Points Name 3 {string}: `system.resources.rp3.name`
+- Resource Points Value 3 {number} `system.resources.rp3.value`
 
 #### Derived Stats
 
-- Initiative Value: `system.derived.init.value`
-- Initiative Bonus: `system.derived.init.bonus`
-- Defense Bonus: `system.derived.def.bonus`
-- Magic Defense Bonus: `system.derived.mdef.bonus`
+- Initiative Value {number}: `system.derived.init.value`
+- Initiative Bonus {number}: `system.derived.init.bonus`
+- Defense Value {number}: `system.derived.def.value`
+- Defense Bonus {number}: `system.derived.def.bonus`
+- Magic Defense Value {number}: `system.derived.mdef.value`
+- Magic Defense Bonus {number}: `system.derived.mdef.bonus`
 
 Example: Increase Defense/Magic Defense by X
 
@@ -135,26 +141,26 @@ Effect Value: true
 
 #### Global Accuracy Bonuses
 
-- Accuracy Check: `system.bonuses.accuracy.accuracyCheck`
-- Magic Check: `system.bonuses.accuracy.magicCheck`
-- Opposed Check: `system.bonuses.accuracy.opposedCheck`
-- Open Check: `system.bonuses.accuracy.openCheck`
+- Accuracy Check {number}: `system.bonuses.accuracy.accuracyCheck`
+- Magic Check {number}: `system.bonuses.accuracy.magicCheck`
+- Opposed Check {number}: `system.bonuses.accuracy.opposedCheck`
+- Open Check {number}: `system.bonuses.accuracy.openCheck`
 
 ##### Melee Bonuses
 
-- Arcane: `system.bonuses.accuracy.arcane`
-- Brawling: `system.bonuses.accuracy.brawling`
-- Dagger: `system.bonuses.accuracy.dagger`
-- Flail: `system.bonuses.accuracy.flail`
-- Heavy: `system.bonuses.accuracy.heavy`
-- Spear: `system.bonuses.accuracy.spear`
-- Sword: `system.bonuses.accuracy.sword`
+- Arcane {number}: `system.bonuses.accuracy.arcane`
+- Brawling {number}: `system.bonuses.accuracy.brawling`
+- Dagger {number}: `system.bonuses.accuracy.dagger`
+- Flail {number}: `system.bonuses.accuracy.flail`
+- Heavy {number}: `system.bonuses.accuracy.heavy`
+- Spear {number}: `system.bonuses.accuracy.spear`
+- Sword {number}: `system.bonuses.accuracy.sword`
 
 ##### Ranged Bonuses
 
-- Bow: `system.bonuses.accuracy.bow`
-- Firearm: `system.bonuses.accuracy.firearm`
-- Thrown: `system.bonuses.accuracy.thrown`
+- Bow {number}: `system.bonuses.accuracy.bow`
+- Firearm {number}: `system.bonuses.accuracy.firearm`
+- Thrown {number}: `system.bonuses.accuracy.thrown`
 
 #### Global Damage Bonuses
 
@@ -164,16 +170,16 @@ Effect Value: true
 
 #### Weapon Damage Bonuses
 
-- Arcane: `system.bonuses.damage.arcane`
-- Bow: `system.bonuses.damage.bow`
-- Brawling: `system.bonuses.damage.brawling`
-- Dagger: `system.bonuses.damage.dagger`
-- Firearm: `system.bonuses.damage.firearm`
-- Flail: `system.bonuses.damage.flail`
-- Heavy: `system.bonuses.damage.heavy`
-- Spear: `system.bonuses.damage.spear`
-- Sword: `system.bonuses.damage.sword`
-- Thrown: `system.bonuses.damage.thrown`
+- Arcane {number}: `system.bonuses.damage.arcane`
+- Bow {number}: `system.bonuses.damage.bow`
+- Brawling {number}: `system.bonuses.damage.brawling`
+- Dagger {number}: `system.bonuses.damage.dagger`
+- Firearm {number}: `system.bonuses.damage.firearm`
+- Flail {number}: `system.bonuses.damage.flail`
+- Heavy {number}: `system.bonuses.damage.heavy`
+- Spear {number}: `system.bonuses.damage.spear`
+- Sword {number}: `system.bonuses.damage.sword`
+- Thrown {number}: `system.bonuses.damage.thrown`
 
 #### Example: Granting "Ranged Weapon Mastery"
 
@@ -189,40 +195,33 @@ As you can see here, `@system.level.value` represents the skill's level.
 
 #### Character Statistics
 
-- Current Zenit: `resources.zenit.value`
-- Current Experience: `system.resources.exp.value`
-- Identity: `system.resources.identity.name`
-- Pronouns: `system.resources.pronouns.name`
-- Theme: `system.resources.theme.name`
-- Origin: `system.resources.origin.name`
+- Current Zenit {number}: `resources.zenit.value`
+- Current Experience {number}: `system.resources.exp.value`
+- Identity {string}: `system.resources.identity.name`
+- Pronouns {string}: `system.resources.pronouns.name`
+- Theme {string}: `system.resources.theme.name`
+- Origin {string}: `system.resources.origin.name`
 
 ### NPC Specific Attributes
 
 #### NPC Statistics
 
-- Traits [string]: `system.traits.value`
-- Species* [string]: `system.species.value`
-- Villain [string]: `system.villain.value`
-- Phases [number]: `system.phases.value`
-- Multipart [string]: `system.multipart.value`
-- isElite [true/false]: Used to determine if NPC is Elite.
-  - **Note:** isElite only applies if NPC rank is set to `1`  
-  - `system.isElite.value`
-- isChampion [interger]: Used to determine the NPC rank.
-  - `system.isChampion.value`
-  - Rank Selection
-    - Soldier = `1`
-    - Champion (2) = `2`
-    - Champion (3) = `2`
-    - Champion (X) = `X`
-- isCompanion [true/false]: Used to determine if NPC is Companion
-  - `system.isCompanion.value`
-- useEquipment [true/false]: Used to determine if an NPC can use Equipment.
+- Traits {string}: `system.traits.value`
+- Species {'beast', 'construct', 'demon', 'elemental', 'humanoid', 'monster', 'plant', 'undead'}: `system.species.value`
+- Villain {"", "minor", "major", "supreme"}: `system.villain.value`
+- Phases {number}: `system.phases.value`
+- Multipart {string}: `system.multipart.value`
+- Rank {"soldier", "elite", "champion", "companion"}: `system.rank.value`
+- Champion Rank {number}: `system.rank.replacedSoldiers`
+- Companion Player Level {number}: `system.companion.playerLevel`
+- Companion Skill Level {number}: `system.companion.skillLevel`
+- useEquipment {boolean}: Used to determine if an NPC can use Equipment.
   - `system.useEquipment.value`
+- Associated Therioforms {string}: `system.associatedTherioforms`
 
 #### Study Roll
 
-- Study [0, 1, 2, 3]: Conditionally renders NPC sheet based on results.
+- Study {0, 1, 2, 3}: Conditionally renders NPC sheet based on results.
   - `system.study.value`
   - Study Selection
     - Reveal All = `0`
