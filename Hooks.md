@@ -3,41 +3,42 @@
 ## Damage
 
 - projectfu.damage.beforeApply
-    - (data: BeforeApplyHookData) => void
-    - `baseDamageInfo`, `extraDamageInfo`, and `clickModifiers` will be the primary data to modify to affect damage
-    - `baseDamageInfo` is the basic data that comes from the damage entry
-    - `extraDamageInfo` is the data that comes from the damage customizer dialog
-    - `clickModifiers` are keyboard modifiers that are applied when clicking on the UI
-    - even if the call path triggering the hook may not have used optional data, you can inject/modify values as if they had
-    - `sourceUuid` is useful to find the damage source. This could be the uuid of an item belonging to an actor or the uuid of an actor itself
-        - e.g. `fromUuidSync(data.sourceUuid)`
+  - (data: BeforeApplyHookData) => void
+  - `baseDamageInfo`, `extraDamageInfo`, and `clickModifiers` will be the primary data to modify to affect damage
+  - `baseDamageInfo` is the basic data that comes from the damage entry
+  - `extraDamageInfo` is the data that comes from the damage customizer dialog
+  - `clickModifiers` are keyboard modifiers that are applied when clicking on the UI
+  - even if the call path triggering the hook may not have used optional data, you can inject/modify values as if they had
+  - `sourceUuid` is useful to find the damage source. This could be the uuid of an item belonging to an actor or the uuid of an actor itself
+    - e.g. `fromUuidSync(data.sourceUuid)`
 
 - projectfu.damage.applyTarget
-    - (data: ApplyTargetHookData) => void
-    - refer to the above projectfu.damage.beforeApply for comments on the same fields
-    - `actor` is the target of the damage (should have named it accordingly >.>)
-    - `overrides` values attempt to bypass parts of damage calculation
-    - `overrides.affinity` should override the affinity calculations in the damage formula and should also affect the messages shown
-    - `overrides.total` simply replaces the end result value of damage dealt
+  - (data: ApplyTargetHookData) => void
+  - refer to the above projectfu.damage.beforeApply for comments on the same fields
+  - `actor` is the target of the damage (should have named it accordingly >.>)
+  - `overrides` values attempt to bypass parts of damage calculation
+  - `overrides.affinity` should override the affinity calculations in the damage formula and should also affect the messages shown
+  - `overrides.total` simply replaces the end result value of damage dealt
 
 ## PrepareData
 
 - projectfu.actor.dataPrepared
-    - (actor: FUActor) => void
+  - (actor: FUActor) => void
 
 - projectfu.item.dataPrepared
-    - (item: FUItem) => void
+  - (item: FUItem) => void
 
 ## Rolls
 
 - studyRoll
-    - (actor: FUActor, journalEntry: JournalEntry) => void
-    - Callback after a study roll is completed
+  - (actor: FUActor, journalEntry: JournalEntry) => void
+  - Callback after a study roll is completed
 
-# Typedefs
+## Typedefs
 
 Nullability may not be accurately captured here
-```
+
+```javascript
 /**
  * @typedef BeforeApplyHookData
  * @prop {Event | null} event  // <- a regular HTML event

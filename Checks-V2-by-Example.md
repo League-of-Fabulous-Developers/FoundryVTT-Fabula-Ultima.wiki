@@ -1,4 +1,7 @@
-# Shadow Strike
+# ChecksV2 Macro Examples
+
+## Shadow Strike
+
 The following is a script macro to automate the Darkblade skill "Shadow Strike" with comments to explain what is being done and why.
 The macro should be executed by the player of the Darkblade.
 

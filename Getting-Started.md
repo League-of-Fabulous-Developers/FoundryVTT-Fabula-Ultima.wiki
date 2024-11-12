@@ -6,7 +6,7 @@ Welcome to ProjectFU! In this guide, we will go through the ins and outs of the 
 
 ## Performing a Group Check
 
-https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c0ff6916-eebe-4876-b17f-a732d0247691
+<https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c0ff6916-eebe-4876-b17f-a732d0247691>
 
 1. The leader initiates a "Group Check."
 2. A dialog menu will appear where you input the required rolls and Difficulty Level.
@@ -29,7 +29,7 @@ To apply damage to a character, first roll an attack or spell. Then, hover over 
 
 ## Damage/Heal Commands
 
-https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/57fb5d00-c4c5-4964-9ff6-bd1d207eb175
+<https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/57fb5d00-c4c5-4964-9ff6-bd1d207eb175>
 
 To add Damage or Restoration effects, use the following syntax: '@DMG[numeric affinity]' or '@HEAL[numeric hp/mp/ip]'. These are commands, you can enter them in the description of an item/actor or in the chat message box. A button with an inline effect will appear.
 
@@ -37,7 +37,7 @@ These effects can clicked (which will apply to current selected actors) or be dr
 
 ## Creating Clocks
 
-https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/70b201ff-c9a0-46b4-9a1d-191aac3b9b67
+<https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/70b201ff-c9a0-46b4-9a1d-191aac3b9b67>
 
 ![Clock Icon](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/ceb852b0-181e-4cee-8d02-5be195cfb9df)
 
@@ -72,14 +72,9 @@ Here's how to set up the behavior roll:
    - **Active Behaviors**: Items added to the behavior roll.
    - **Inactive Behaviors**: Removed from the behavior roll.
    - **Weight**: Higher numbers increase the likelihood of selecting this behavior.
+3. Adding Items to Behavior Roll. ![Add to Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/086566b9-baf0-481a-bc86-d299d34c6361)
 
-3. Adding Items to Behavior Roll
-
-![Add to Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/086566b9-baf0-481a-bc86-d299d34c6361)
-
-4. Triggering the Behavior Roll
-
-![Trigger Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/f3c4ccb1-c301-4704-8d30-0ea89cd5d266)
+4. Triggering the Behavior Roll. ![Trigger Behavior Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/f3c4ccb1-c301-4704-8d30-0ea89cd5d266)
 
 #### Usage
 
@@ -92,7 +87,7 @@ After setting up, follow these steps to use the behavior roll:
 
 ## Performing a Study Roll
 
-https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c095f87b-0796-45a9-ac04-927a3f36f33d
+<https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c095f87b-0796-45a9-ac04-927a3f36f33d>
 
 ![alt text](Foundry_Virtual_Tabletop_T259MavmOH.jpg)
 
@@ -112,7 +107,6 @@ https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets
 
 With the new Custom Active Effect GUI available in V2.3.7+, you will be able to create custom effects that you could drag and drop into character sheets/tokens.
 
-
 **Note:**  In this example I'll be showing you how to create Elemental Shroud.
 
 1. Under description, open editor, navigate to the icon "ProjectFU Text Commands" and click Active Effect.
@@ -120,6 +114,3 @@ With the new Custom Active Effect GUI available in V2.3.7+, you will be able to 
 3. Set a name and icon, in this case type "Air Resistance".
 4. Click "Changes+" then select "Grant Resistance", then select "Air" for Damage Type.
 5. Repeat these steps for each
-
-
-

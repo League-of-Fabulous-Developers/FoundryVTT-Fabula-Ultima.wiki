@@ -1,6 +1,7 @@
-This is a the documentation for the unofficial Fabula Ultima game system for FoundryVTT.
 
 # Contents
+
+This is the documentation for the unofficial Fabula Ultima game system for FoundryVTT.
 
 ## Getting Started
 
@@ -17,7 +18,3 @@ This is a the documentation for the unofficial Fabula Ultima game system for Fou
 - [System Settings](System-Settings)
 - [Checks V2](Checks-V2)
 - [Hooks](Hooks)
-
-
-
-## Migrate pre-existing world/older versions to new system

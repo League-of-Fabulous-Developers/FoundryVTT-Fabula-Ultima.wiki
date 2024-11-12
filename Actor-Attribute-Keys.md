@@ -132,12 +132,10 @@ Example: Grant Status Effect Immunity
 - Choose `Override` under `Change Mode`
 - Change `Effect Value` to `true`
 
-
 Replace <key> the the following:
 
 Change Mode: Override
-Effect Value: true 
-
+Effect Value: true
 
 #### Global Accuracy Bonuses
 
