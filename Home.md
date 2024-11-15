@@ -6,8 +6,8 @@ This is the documentation for the unofficial Fabula Ultima game system for Found
 ## Getting Started
 
 - [Getting Started](Getting-Started)
-- [Features & Overview](Features Overview)
 - [Migration Tutorial](Migration-Tutorial)
+- [Features Overview](Features-Overview)
 - [Actor Sheet Preview](Actor-Sheet-Preview)
 - [Items Sheet Preview](Item-Sheet-Preview)
 - [Supported Modules](Supported-Modules)
