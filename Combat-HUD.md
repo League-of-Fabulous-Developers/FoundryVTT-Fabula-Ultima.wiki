@@ -2,7 +2,7 @@
 
 ![comat-hud](https://github.com/user-attachments/assets/6f0bf43c-3aff-4dc4-ae37-465124023d41)
 
-The Combat HUD by [KzMz](https://github.com/KzMz) is a feature reminiscent of oldschool jrpg (think [example](https://www.digitallydownloaded.net/wp-content/uploads/2023/11/3.jpg))
+The Combat HUD by [KzMz](https://github.com/KzMz) is a feature reminiscent of oldschool jrpg.
 
 ## Setting up
 
