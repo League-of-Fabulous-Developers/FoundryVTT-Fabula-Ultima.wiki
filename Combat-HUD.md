@@ -19,4 +19,6 @@ Like the "Combat Encounters" side panel, the combat hud will function similarly.
 
 * Left Click on PC/NPC portrait to select a token | Shift+Left Click to select multiple tokens
 * Press T on PC/NPC portrait to target a token | Shift+T to target multiple tokens
-* Double Click PC portrait to open sheet | Double click NPC portrait to open NPC's journal entry (Check out [Performing a Study Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/wiki/Getting-Started#performing-a-study-roll) on how to generate studied npc journals)
+* Double Click PC portrait to PC sheet
+  - [GM] Double click NPC portrait to open NPC sheet
+  - [Player] Double click NPC portrait to open NPC's journal entry (Check out [Performing a Study Roll](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/wiki/Getting-Started#performing-a-study-roll) on how to generate studied npc journals)
