@@ -6,9 +6,9 @@ Welcome to ProjectFU! In this guide, we will go through the ins and outs of the 
 
 ## Character Creation
 
-Here is the typical character creation process:
+Here is the typical character creation process & sheet preview:
 
-<https://github.com/user-attachments/assets/a2ff4ce6-6289-4784-a888-567eb0a12c69>
+https://github.com/user-attachments/assets/564a6cc8-4fed-451b-b4b6-ed376bb4d5c1
 
 ## Performing a Group Check
 
