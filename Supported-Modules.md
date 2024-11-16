@@ -58,3 +58,4 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 ## Cool Macros
 
 **[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers.
+**[True Damage Modification Macro](https://gist.github.com/Element-Re/86ad1558c2ae7960e3ebf7778a4f763a)**: This macro will handle cases modifying incoming damage for cases like Defensive Mastery.
