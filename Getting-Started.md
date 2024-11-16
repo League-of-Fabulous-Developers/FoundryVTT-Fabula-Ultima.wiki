@@ -4,6 +4,12 @@
 
 Welcome to ProjectFU! In this guide, we will go through the ins and outs of the system.
 
+## Character Creation
+
+Here is the typical character creation process:
+
+<https://github.com/user-attachments/assets/a2ff4ce6-6289-4784-a888-567eb0a12c69>
+
 ## Performing a Group Check
 
 <https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima/assets/16845165/c0ff6916-eebe-4876-b17f-a732d0247691>
