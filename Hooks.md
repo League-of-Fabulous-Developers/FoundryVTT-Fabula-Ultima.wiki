@@ -1,6 +1,30 @@
-# FUHooks
+# System Hooks
 
-## Damage
+The following are the hooks that module developers can use to register callbacks within the lifecycle of the system. They can be found within the constant `FUHooks`.
+
+## Damage Pipeline
+
+The following hooks accept a callback that accepts a `DamagePipelineContext` object and returns a `Boolean` to know whether subsequent callbacks should be invoked.
+
+```javascript
+/**
+ * @property {Number} affinity The index of the affinity
+ * @property {String} affinityMessage The localized affinity message to use
+ * @property {FU.damageTypes} damageType
+ * @property {Number} amount The base amount before bonuses or modifiers are applied
+ * @property {Map<String, Number>} bonuses Increments
+ * @property {Map<String, Number>} modifiers Multipliers
+ * @property {String} breakdown
+ * @extends PipelineContext
+ */
+```
+
+- `DAMAGE_PIPELINE_PRE_CALCULATE`: Used for modifying the bonuses/modifiers before the result of a damage calculation is applied onto an actor.
+- `DAMAGE_PIPELINE_POST_CALCULATE`:  Used for directly modifying the result of a damage calculation is applied onto an actor. This should be used only when modifying the former is unfeasable.
+
+### Legacy Hooks
+
+The following hooks are still supported by a translation step. We recommend you migrate from them onto the newer ones as they have been marked for deprecation.
 
 - projectfu.damage.beforeApply
   - (data: BeforeApplyHookData) => void
