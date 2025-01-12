@@ -36,5 +36,4 @@ Note that `actor` is a direct reference to `CharacterDataModel` or `NpcDataModel
 - `@DMG[&step(15,25,35) fire]`
 - `@GAIN(10*&sl('regen-skill') mp]`
 - `@LOSS[$heavy+5 mp]`
-- `@CHECK[dex mig]
-- `@CHECK[dex mig easy]
+- `@CHECK[dex mig]`, `@CHECK[dex mig easy]`, `@CHECK[mig wlp ($sl)]
