@@ -1,6 +1,6 @@
 The system supports a custom syntax for expressions within the following contexts:
 
-- Inline commands in a `ChatMessage` such as `@DMG`, `@GAIN`, `@LOSS`.
+- Inline commands in a `ChatMessage` such as `@DMG`, `@GAIN`, `@LOSS`, `@CHECK`.
 - Active Effect values.
 
 ## Syntax
@@ -36,3 +36,5 @@ Note that `actor` is a direct reference to `CharacterDataModel` or `NpcDataModel
 - `@DMG[&step(15,25,35) fire]`
 - `@GAIN(10*&sl('regen-skill') mp]`
 - `@LOSS[$heavy+5 mp]`
+- `@CHECK[dex mig]
+- `@CHECK[dex mig easy]
