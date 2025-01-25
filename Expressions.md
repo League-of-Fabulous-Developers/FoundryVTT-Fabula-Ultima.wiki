@@ -26,8 +26,7 @@ Note that `actor` is a direct reference to `CharacterDataModel` or `NpcDataModel
 - `$il`, `$sl`: Returns item/skill level
 
 ### Macros
-
-- `&sl(...)`: Returns the level of the given skill owned by the actor by its fuid. For example `&sl("defensive-mastery")`
+- `&sl(...)`: Returns the level of the given skill owned by the actor by its fuid. For example, `&sl("defensive-mastery")`. You can find the fuid of an item in the Effects tab of an item sheet.
 - `&step(L5, L20, L40)`: Chooses one of the given values depending on the level of the actor. For example `&step(40,50,60)`
 
 ## Examples
