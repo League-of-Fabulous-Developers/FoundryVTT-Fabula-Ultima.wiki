@@ -10,6 +10,22 @@ In this page I will write down one of the possible approaches to setting a devel
 
 # Development
 
-1. From any open terminal you can launch the server by executing `main.js` on the Foundry installation directory. On Windows this can usually be done by `node "C:/Program Files/Foundry Virtual Tabletop/resources/app/main.js"`
+1. From any open terminal you can launch the server by executing `main.js` on the Foundry installation directory. On Windows this can usually be done by `node "C:/Program Files/Foundry Virtual Tabletop/resources/app/main.js"`. 
 2. Open up your browser and go to `localhost:30000`, or `http://127.0.0.1:30000`. From the launch page verify that you are able to see your Fabula Ultima installation under `Systems`. If it's there navigate back to `Worlds` and create an empty one that you will be using for development. I normally call them `Sandbox`.
 3. Launch the world as a game master, verifying you have access to the system compendiums and that the data was loaded correctly.
+
+## IDE
+
+I personally use the non-commercial license of [Webstorm](https://www.jetbrains.com/webstorm/) to great effect. When working in it I also **heavily** recommend turning on the option to run `prettier` (the linter which runs on each pre-commit hook) in order to prevent regular merge conflicts. You can do so here:
+
+![image](https://github.com/user-attachments/assets/c6c287db-1cce-454f-bad0-2212f43533a7)
+
+For a work session I do the following:
+
+- Open the project in Webstorm
+- Switch to a terminal tab and launch the server
+- Open my browser on localhost and login to my local world.
+
+## Editing CSS
+
+The project uses SCSS, which gets compiled into CSS files during the pre-commit hook. If editing these one can spawn another terminal and run `npm run watch` in order to automatically watch for updates while working.
