@@ -8,5 +8,6 @@ So when first cloning the project,
 2. From here you can edit the compendium items in Foundry.
 3. After making changes close foundry, and run `npm run unpack`
 4. Commit as usual.
+5. For consequent edits, you can keep invoking `npp rum pack`.
 
-Note that the github workflow automates packing on release.
+_Note that the github workflow automates packing on release._
