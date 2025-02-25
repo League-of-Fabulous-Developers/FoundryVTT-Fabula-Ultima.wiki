@@ -12,7 +12,8 @@ In this page I will write down one of the possible approaches to setting a devel
 
 1. From any open terminal you can launch the server by executing `main.js` on the Foundry installation directory. On Windows this can usually be done by `node "C:/Program Files/Foundry Virtual Tabletop/resources/app/main.js"`. 
 2. Open up your browser and go to `localhost:30000`, or `http://127.0.0.1:30000`. From the launch page verify that you are able to see your Fabula Ultima installation under `Systems`. If it's there navigate back to `Worlds` and create an empty one that you will be using for development. I normally call them `Sandbox`.
-3. Launch the world as a game master, verifying you have access to the system compendiums and that the data was loaded correctly.
+3. In a terminal at the root of the system directory, run the following commands: `npm install` (Install packages), `npm run pack` (package the compendiums, so that their entries are available in Foundry) then `npm rnn build` (regenerate css files among other things).
+5. Launch the world as a game master, verifying you have access to the system compendiums and that the data was loaded correctly.
 
 ## IDE
 
