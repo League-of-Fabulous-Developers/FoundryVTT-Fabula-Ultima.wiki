@@ -2,8 +2,6 @@
 
 These attribute keys are useful for Active Effects, macros, and anything else that interacts with the Foundry Virtual Tabletop API.
 
-You can also visit our [Active Effect Google Sheet](https://docs.google.com/spreadsheets/d/1uNgG9rzaOUVfwUasznqKRYiVsMUpmfysoYFkXQWwTyg/edit#gid=0) for pre-made active effects.
-
 ## Characters and NPCs
 
 Determining the actor type can be accessed through: `actor.type`
@@ -37,16 +35,6 @@ Example: Improve/Reduce Attribute
 - IP Current {number}: `system.resources.ip.value`
 - IP Bonus {number}: `system.resources.ip.bonus`
 - Fabula Points {number}: `system.resources.fp.value`
-
-> [!WARNING]
-> Resource Points will be removed from the system in favor of creating them via miscAbility items.
-
-- Resource Points Name 1 {string}: `system.resources.rp1.name`
-- Resource Points Value 1 {number}: `system.resources.rp1.value`
-- Resource Points Name 2 {string}: `system.resources.rp2.name`
-- Resource Points Value 2 {number}: `system.resources.rp2.value`
-- Resource Points Name 3 {string}: `system.resources.rp3.name`
-- Resource Points Value 3 {number} `system.resources.rp3.value`
 
 #### Derived Stats
 
