@@ -15,6 +15,7 @@ One can invoke functions on the item or the actor:
 One can reference properties on the item or the actor that owns the item:
 
 - `@actor.bonuses.damage.sword`
+- `@target.level`
 - `@item.level.value`
 
 Note that `actor` is a direct reference to `CharacterDataModel` or `NpcDataModel` whereas `item` is a reference to one of the data models that an item can have depending on its type, such as `WeaponDataModel` or `SkillDataModel` and so on...
