@@ -9,7 +9,7 @@ Determining the item type can be accessed through: `item.type`
 (*) - Attributes cannot be edited and are not visible unless automation is turned off in system settings.
 
 > [!WARNING]
-> Quality/Opportunity field will be removed at a later patch in favor of creating qualities/opportunities via active effects
+> Quality/Opportunity field will be removed at a later patch in favor of creating items that can be embedded within items
 
 > [!WARNING]
 > Dual Shield will be removed in a later patch in favor of equipping twin shield in the phantom/aux equipment slot, and equipping two shields in main and off hand respectively.
