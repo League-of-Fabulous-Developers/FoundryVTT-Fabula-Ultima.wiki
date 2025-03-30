@@ -253,11 +253,6 @@ Source {string}: `system.source.value`
 - @property {number} clock.value
 - @property {string} clock.value
 
-### Zero Power
-
-> [!WARNING]
-> Zero Power item type will be removed at a later patch in favor of the zero power optional feature item type
-
 ## NPC Specific Items
 
 ### Basic
