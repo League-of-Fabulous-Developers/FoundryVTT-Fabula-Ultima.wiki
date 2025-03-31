@@ -11,7 +11,7 @@ The system supports a custom syntax for expressions within the following context
 - `$cl`: Returns the character level
 - `$il`, `$sl`: Returns item/skill level
 - `$(mig|dex|wlp|ins)`: Returns attribute size
-- `tsc`: Returns the number of status effects on target
+- `$tsc`: Returns the number of status effects on target
 
 ### Macros
 - `&sl(...)`: Returns the level of the given skill owned by the actor by its fuid. For example, `&sl("defensive-mastery")`. You can find the fuid of an item in the Effects tab of an item sheet.
