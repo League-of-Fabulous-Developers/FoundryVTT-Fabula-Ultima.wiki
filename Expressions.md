@@ -10,7 +10,7 @@ The system supports a custom syntax for expressions within the following context
 - `$(minor|heavy|massive)`: Uses the actor's level to compute the value from the standard improvised effect table.
 - `$cl`: Returns the character level
 - `$il`, `$sl`: Returns item/skill level
-- `$(mig|dex|wlp|ins): Returns attribute size
+- `$(mig|dex|wlp|ins)`: Returns attribute size
 - `tsc`: Returns the number of status effects on target
 
 ### Macros
