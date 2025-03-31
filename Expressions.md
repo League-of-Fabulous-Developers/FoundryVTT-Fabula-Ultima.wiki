@@ -7,14 +7,15 @@ The system supports a custom syntax for expressions within the following context
 
 ### Reference Functions and Properties
 
-One can invoke functions on the item or the actor:
+One can invoke functions that return a `Number` on the item or the actor:
 
-- @actor.computeSomething(...)
+- @source.computeSomething(...)
+- @target.DoSomething(..)
 ` @item.getSomething(...)
 
-One can reference properties on the item or the actor that owns the item:
+One can reference `Number` properties on the item or the actor that owns the item:
 
-- `@actor.bonuses.damage.sword`
+- `@source.bonuses.damage.sword`
 - `@target.level`
 - `@item.level.value`
 
@@ -25,6 +26,8 @@ Note that `actor` is a direct reference to `CharacterDataModel` or `NpcDataModel
 - `$(minor|heavy|massive)`: Uses the actor's level to compute the value from the standard improvised effect table.
 - `$cl`: Returns the character level
 - `$il`, `$sl`: Returns item/skill level
+- `$(mig|dex|wlp|ins): Returns attribute size
+- `tsc`: Returns the number of status effects on target
 
 ### Macros
 - `&sl(...)`: Returns the level of the given skill owned by the actor by its fuid. For example, `&sl("defensive-mastery")`. You can find the fuid of an item in the Effects tab of an item sheet.
