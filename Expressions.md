@@ -23,7 +23,7 @@ One can invoke functions that return a `Number` on the item or the actor:
 
 - `@source.computeSomething(...)`
 - `@target.DoSomething(..)`
-` `@item.getSomething(...)`
+- `@item.getSomething(...)`
 
 One can reference `Number` properties on the item or the actor that owns the item:
 
