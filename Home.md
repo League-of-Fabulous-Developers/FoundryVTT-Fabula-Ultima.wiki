@@ -17,10 +17,11 @@ This is the documentation for the unofficial Fabula Ultima game system for Found
 
 - [Actor Attribute Keys](Actor-Attribute-Keys)
 - [Item Attribute Keys](Item-Attribute-Keys)
-- [System Settings](System-Settings)
 - [Expressions](Expressions)
+- [Inline Commands](Inline-Commands)
 - [Checks V2](Checks-V2)
 - [Hooks](Hooks)
+- [System Settings](System-Settings)
 
 ## Developers
 
