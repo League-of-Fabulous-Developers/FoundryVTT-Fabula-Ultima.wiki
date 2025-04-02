@@ -2,7 +2,9 @@ We provide support for clickable commands in the descriptions of items, which ar
 
 ## Commands
 
-- `@DMG[amount type]`: Applies damage to an actor.
+### Damage
+
+- `@DMG[amount type]`: Applies damage to an actor. 
 - `@GAIN[amount resource]`: Applies a resource gain to an actor.
 - `@LOSS[amount resource]`: Applies a resource loss to an actor.
 - `@CHECK[first second modifier]`: Rolls an attribute check on an actor, with an optional modifier..
@@ -16,7 +18,14 @@ All of these inlines support the optional:
 - **Label**: A custom label defined like so: `@INLINE[...]{Free Hug}`
 - **Traits**: A list of traits, defined like so: `@INLINE[...|cool,non-lethal|]`
 
+### Examples
+
+- `@DMG[15 fire]`
+- `@GAIN[30 hp]`
+- `@LOSS[10 mp]`
+- `@CHECK[mig dex]`, `@CHECK[ins wlp 13]`
+
 ## Inputs
 
-- The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [Expressions](Expressions).
+- The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [expressions](Expressions).
 - The `resource` variable supports `hp`, `mp`, `ip`, `zenit`, `fp`.
