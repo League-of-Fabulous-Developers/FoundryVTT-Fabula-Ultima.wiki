@@ -6,8 +6,6 @@ We provide support for clickable commands in the descriptions of items, which ar
 - The `resource` variable supports `hp`, `mp`, `ip`, `zenit`, `fp`.
 - The `category` variable supports `all`, `attack`, `skill`, `spell`
 - The `type` variable supports `fire`, `ice`, ...
-- The `affinity` variable supports `resistance`, `vulnerable`, `none`, etc.
-- The `priority` variable supports `priority`, `normal`. It is optional.
 
 ## Commands
 
@@ -15,10 +13,12 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `@GAIN[amount resource]`: Applies a resource gain to an actor.
 - `@LOSS[amount resource]`: Applies a resource loss to an actor.
 - `@CHECK[first second modifier]`: Rolls an attribute check on an actor, with an optional modifier.
-- `@TYPE[damage category type priority|normal]`: Applies an effect on an actor that adds a damage type override to one of the given categories.
+- `@TYPE[damage category type priority|normal]`: Applies an effect on an actor that adds a damage type override to one of the given categories. (The last argument is optional)
 - `@TYPE[affinity type resistance|vulnerability|...]`: Applies an effect that modifies an affinity of an actor.
 - `@EFFECT[uuid|status|base64]`: Applies an effect to an actor.
 - `@WEAPON[type]`: Applies an effect to an equipped weapon that changes its damage type.
+
+_Note that the usage of `|` in the above is just to illustrate the options for an argument, and is not to be confused with the labeling syntax below._
 
 ### Optional
 
