@@ -11,6 +11,10 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `@EFFECT[uuid|base64]`: Applies an effect to an actor.
 - `@WEAPON[ice|fire|...]`: Applies an effect to an equipped weapon that changes its damage type.
 
+## Inputs
+
+The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [Expressions](Expressions).
+
 All of these inlines support the optional: 
 
 - **Label**: A custom label defined like so: `@INLINE[...]{Free Hug}`
