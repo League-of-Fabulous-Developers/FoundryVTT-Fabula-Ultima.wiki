@@ -45,7 +45,7 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 
 ***
 
-- **[Unarekin's ProjectFU Macros](https://github.com/Unarekin/ProjectFU-Macros)**:  This macro includes MATT Macros, Resource Modification Dialog, and Super Secret Functionality Macros.
+**[Unarekin's ProjectFU Macros](https://github.com/Unarekin/ProjectFU-Macros)**:  This macro includes MATT Macros, Resource Modification Dialog, and Super Secret Functionality Macros.
 >Manifest URL: `https://github.com/Unarekin/ProjectFU-Macros/releases/latest/download/module.json`
 
 ***
