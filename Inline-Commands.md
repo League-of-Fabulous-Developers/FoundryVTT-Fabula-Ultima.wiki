@@ -33,7 +33,7 @@ _Note that the usage of `|` in the above is just to illustrate the options for a
 - `@DMG[15 fire]`
 - `@GAIN[30 hp]`
 - `@LOSS[10 mp]`
-- `@CHECK[mig dex]`, `@CHECK[ins wlp 13]`
+- `@CHECK[mig dex]`, `@CHECK[ins wlp 13]`, `@CHECK[ins wlp (2) 10]`
 - `@TYPE[damage all fire]`
 - `@TYPE[affinity ice normal]`
 - `@EFFECT[weak]`
