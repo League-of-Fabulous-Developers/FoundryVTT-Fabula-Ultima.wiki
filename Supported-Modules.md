@@ -45,6 +45,16 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 
 ***
 
+- **[Unarekin's ProjectFU Macros](https://github.com/Unarekin/ProjectFU-Macros)**:  This macro includes MATT Macros, Resource Modification Dialog, and Super Secret Functionality Macros.
+>Manifest URL: `https://github.com/Unarekin/ProjectFU-Macros/releases/latest/download/module.json`
+
+***
+
+**[Stage Manager](https://github.com/Unarekin/FoundryVTT-Stage-Manager)**: A powerful, multi-purpose module for Foundry VTT that can handle visual novel style dialogues as well as placing GUI elements on the screen. .
+>Manifest URL: `https://github.com/Unarekin/FoundryVTT-Stage-Manager/releases/download/1.0.0-alpha2/module.json`
+
+***
+
 **[Battle Transitions](https://github.com/Unarekin/FoundryVTT-Battle-Transitions)**: This module will add some transition effects that can be triggered as part of activating a scene either via code/macro, the navigation bar context menu, or automatically when the scene is activated.
 >Manifest URL: `https://github.com/Unarekin/FoundryVTT-Battle-Transitions/releases/latest/download/module.json`
 
