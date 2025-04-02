@@ -10,7 +10,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `@CHECK[first second modifier]`: Rolls an attribute check on an actor, with an optional modifier..
 - `@TYPE[damage all|attack|skill|spell fire|ice|... priority|normal]`: Applies an effect on an actor that adds a damage type override to one of the given categories.
 - `@TYPE[affinity fire|ice|... resistance|vulnerability|...]`: Applies an effect that modifies an affinity of an actor.
-- `@EFFECT[uuid|base64]`: Applies an effect to an actor.
+- `@EFFECT[uuid|status|base64]`: Applies an effect to an actor.
 - `@WEAPON[ice|fire|...]`: Applies an effect to an equipped weapon that changes its damage type.
 
 All of these inlines support the optional: 
@@ -24,6 +24,10 @@ All of these inlines support the optional:
 - `@GAIN[30 hp]`
 - `@LOSS[10 mp]`
 - `@CHECK[mig dex]`, `@CHECK[ins wlp 13]`
+- `@TYPE[damage all fire]`
+- `@TYPE[affinity ice normal]`
+- `@EFFECT[weak]`
+- `@EFFECT[Compendium.projectfu.skills.Cc1391vhlS1yIMrI]`
 
 ## Inputs
 
