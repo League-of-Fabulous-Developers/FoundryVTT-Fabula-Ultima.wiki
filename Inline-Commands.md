@@ -28,6 +28,7 @@ All of these inlines support the optional:
 - `@TYPE[affinity ice normal]`
 - `@EFFECT[weak]`
 - `@EFFECT[Compendium.projectfu.skills.Cc1391vhlS1yIMrI]`
+- `@WEAPON[fire]`
 
 ## Inputs
 
