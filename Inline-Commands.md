@@ -18,4 +18,5 @@ All of these inlines support the optional:
 
 ## Inputs
 
-The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [Expressions](Expressions).
+- The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [Expressions](Expressions).
+- The `resource` variable supports `hp`, `mp`, `ip`, `zenit`, `fp`.
