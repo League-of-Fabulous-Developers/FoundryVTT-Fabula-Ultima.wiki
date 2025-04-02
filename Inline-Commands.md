@@ -6,13 +6,14 @@ We provide support for clickable commands in the descriptions of items, which ar
 
 ## Commands
 
-- `@DMG[amount type]`
-- @GAIN[]
-- @LOSS[]
-- @CHECK[]
-- @TYPE[]
-- @EFFECT[]
-- @WEAPON[]
+- `@DMG[amount type]`: Applies damage to an actor.
+- `@GAIN[amount resource]`: Applies a resource gain to an actor.
+- `@LOSS[amount resource]`: Applies a resource loss to an actor.
+- `@CHECK[first second modifier]`: Rolls an attribute check on an actor, with an optional modifier..
+- `@TYPE[damage all|attack|skill|spell fire|ice|... priority|normal]`: Applies an effect on an actor that adds a damage type override to one of the given categories.
+- `@TYPE[affinity fire|ice|... resistance|vulnerability|...]`: Applies an effect that modifies an affinity of an actor.
+- `@EFFECT[uuid|base64]`: Applies an effect to an actor.
+- `@WEAPON[ice|fire|...]`: Applies an effect to an equipped weapon that changes its damage type.
 
 All of these inlines support the optional: 
 
