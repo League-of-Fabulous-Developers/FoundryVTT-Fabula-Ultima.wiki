@@ -1,9 +1,5 @@
 We provide support for clickable commands in the descriptions of items, which are often then posted as chat messages.
 
-## Inputs
-
-- `type`: 'fire', 'ice', ...
-
 ## Commands
 
 - `@DMG[amount type]`: Applies damage to an actor.
