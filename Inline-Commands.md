@@ -5,7 +5,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [expressions](Expressions).
 - The `resource` variable supports `hp`, `mp`, `ip`, `zenit`, `fp`.
 - The `category` variable supports `all`, `attack`, `skill`, `spell`
-- The `type` variable supports `fire`, `ice`, ...
+- The `type` variable supports `fire`, `ice`, `earth`, `bolt`, `air`, `dark`, `light`, `poison`, `untyped`.
 
 ## Commands
 
