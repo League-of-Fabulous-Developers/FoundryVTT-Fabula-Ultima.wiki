@@ -14,7 +14,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - @EFFECT[]
 - @WEAPON[]
 
-All of these inlines support optional: 
+All of these inlines support the optional: 
 
-- Label: A custom label defined like so: `@INLINE[...]{Free Hug}`
-- Traits: A list of traits, defined like so: `@INLINE[...|cool,non-lethal|]`
+- **Label**: A custom label defined like so: `@INLINE[...]{Free Hug}`
+- **Traits**: A list of traits, defined like so: `@INLINE[...|cool,non-lethal|]`
