@@ -2,12 +2,13 @@ We provide support for clickable commands in the descriptions of items, which ar
 
 ## Inputs
 
-- The `amount` variable in `DMG`, `GAIN` and `LOSS` supports the usage of [expressions](Expressions).
+- The `amount` and `modifier` variable in `DMG`, `GAIN` and `LOSS` supports both an number and the usage of [expressions](Expressions).
 - The `resource` variable supports `hp`, `mp`, `ip`, `zenit`, `fp`.
 - The `category` variable supports `all`, `attack`, `skill`, `spell`
 - The `type` variable supports `fire`, `ice`, `earth`, `bolt`, `air`, `dark`, `light`, `poison`, `untyped`.
 - The `first` and `second` variable supports `mig`, `dex`, `ins`, `wlp`.
 - The `dl` variable refers to the difficulty level.
+- The `affType` variable supports `resistance`, `vulnerability`, `immunity`, `absorption`.
 
 ## Commands
 
@@ -16,7 +17,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `@LOSS[amount resource]`: Applies a resource loss to an actor.
 - `@CHECK[first second (modifier) dl]`: Rolls an attribute check on an actor, with an optional modifier inside parenthesis, and optional difficulty level.
 - `@TYPE[damage category type priority|normal]`: Applies an effect on an actor that adds a damage type override to one of the given categories. (The last argument is optional)
-- `@TYPE[affinity type resistance|vulnerability|...]`: Applies an effect that modifies an affinity of an actor.
+- `@TYPE[affinity type affType]`: Applies an effect that modifies an affinity of an actor.
 - `@EFFECT[uuid|status|base64]`: Applies an effect to an actor.
 - `@WEAPON[type]`: Applies an effect to an equipped weapon that changes its damage type.
 
