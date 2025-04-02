@@ -2,8 +2,6 @@ We provide support for clickable commands in the descriptions of items, which ar
 
 ## Commands
 
-### Damage
-
 - `@DMG[amount type]`: Applies damage to an actor. 
 - `@GAIN[amount resource]`: Applies a resource gain to an actor.
 - `@LOSS[amount resource]`: Applies a resource loss to an actor.
@@ -13,7 +11,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `@EFFECT[uuid|status|base64]`: Applies an effect to an actor.
 - `@WEAPON[ice|fire|...]`: Applies an effect to an equipped weapon that changes its damage type.
 
-All of these inlines support the optional: 
+### Optional
 
 - **Label**: A custom label defined like so: `@INLINE[...]{Free Hug}`
 - **Traits**: A list of traits, defined like so: `@INLINE[...|cool,non-lethal|]`
