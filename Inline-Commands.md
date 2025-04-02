@@ -6,6 +6,8 @@ We provide support for clickable commands in the descriptions of items, which ar
 - The `resource` variable supports `hp`, `mp`, `ip`, `zenit`, `fp`.
 - The `category` variable supports `all`, `attack`, `skill`, `spell`
 - The `type` variable supports `fire`, `ice`, `earth`, `bolt`, `air`, `dark`, `light`, `poison`, `untyped`.
+- The `first` and `second` variable supports `mig`, `dex`, `ins`, `wlp`.
+- The `dl` variable refers to the difficulty level.
 
 ## Commands
 
