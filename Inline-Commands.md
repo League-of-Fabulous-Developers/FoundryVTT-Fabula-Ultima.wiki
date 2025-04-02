@@ -12,7 +12,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `@DMG[amount type]`: Applies damage to an actor. 
 - `@GAIN[amount resource]`: Applies a resource gain to an actor.
 - `@LOSS[amount resource]`: Applies a resource loss to an actor.
-- `@CHECK[first second modifier]`: Rolls an attribute check on an actor, with an optional modifier.
+- `@CHECK[first second (modifier) dl]`: Rolls an attribute check on an actor, with an optional modifier inside parenthesis, and optional difficulty level.
 - `@TYPE[damage category type priority|normal]`: Applies an effect on an actor that adds a damage type override to one of the given categories. (The last argument is optional)
 - `@TYPE[affinity type resistance|vulnerability|...]`: Applies an effect that modifies an affinity of an actor.
 - `@EFFECT[uuid|status|base64]`: Applies an effect to an actor.
