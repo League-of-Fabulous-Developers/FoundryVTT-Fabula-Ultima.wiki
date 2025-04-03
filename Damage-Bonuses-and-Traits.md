@@ -1,6 +1,6 @@
-The following:
-
 ## Traits
+
+The following are traits respected by the damage pipeline when used in skills, spells and inline damage.
 
 - `ignore-resistances`
 - `ignore-immunities`
@@ -11,7 +11,8 @@ The following:
 
 ## Bonuses
 
-The following are flat damage bonuses which can be adjusted on actors:
+The following are flat damage bonuses which can be adjusted on source actors (`system.bonuses.damage`) or target actors (`system.bonuses.incomingDamage`):
+
 - `all`
 - `melee`
 - `ranged`
@@ -43,8 +44,3 @@ The following are flat damage bonuses which can be adjusted on actors:
 - `monster`
 - `plant`
 - `undead`
-
-They can be modified in active effects as follows:
-
-- Source (Outgoing): `system.bonuses.damage.`
-- Target (Incoming): `system.bonuses.incomingDamage`
