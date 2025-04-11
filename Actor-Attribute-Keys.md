@@ -128,6 +128,8 @@ Effect Value: true
 #### Global Accuracy Bonuses
 
 - Accuracy Check {number}: `system.bonuses.accuracy.accuracyCheck`
+- Melee Accuracy Check {number}: `system.bonuses.accuracy.accuracyMelee`
+- Ranged Accuracy Check {number}: `system.bonuses.accuracy.accuracyRanged`
 - Magic Check {number}: `system.bonuses.accuracy.magicCheck`
 - Opposed Check {number}: `system.bonuses.accuracy.opposedCheck`
 - Open Check {number}: `system.bonuses.accuracy.openCheck`
@@ -150,6 +152,7 @@ Effect Value: true
 
 #### Global Damage Bonuses
 
+- All: `system.bonuses.damage.all`
 - Melee: `system.bonuses.damage.melee`
 - Ranged: `system.bonuses.damage.ranged`
 - Spell: `system.bonuses.damage.spell`
@@ -167,6 +170,29 @@ Effect Value: true
 - Sword {number}: `system.bonuses.damage.sword`
 - Thrown {number}: `system.bonuses.damage.thrown`
 
+#### Affinity Damage Bonuses
+
+- Physical {number}: `system.bonuses.damage.physical`
+- Air {number}: `system.bonuses.damage.air`
+- Bolt {number}: `system.bonuses.damage.bolt`
+- Dark {number}: `system.bonuses.damage.dark`
+- Earth {number}: `system.bonuses.damage.earth`
+- Fire {number}: `system.bonuses.damage.fire`
+- Ice {number}: `system.bonuses.damage.ice`
+- Light {number}: `system.bonuses.damage.light`
+- Poison {number}: `system.bonuses.damage.poison`
+
+#### Species Damage Bonuses
+
+- Beast {number}: `system.bonuses.damage.beast`
+- Construct {number}: `system.bonuses.damage.construct`
+- Demon {number}: `system.bonuses.damage.demon`
+- Elemental {number}: `system.bonuses.damage.elemental`
+- Humanoid {number}: `system.bonuses.damage.humanoid`
+- Monster {number}: `system.bonuses.damage.monster`
+- Plant {number}: `system.bonuses.damage.plant`
+- Undead {number}: `system.bonuses.damage.undead`
+
 #### Example: Granting "Ranged Weapon Mastery"
 
 This skill provides an SL bonus to all **range** weapons.
@@ -176,6 +202,74 @@ This is how you'd create the following active effect.
 As you can see here, `@system.level.value` represents the skill's level.
 
 [Note]: Arithmetic Operations are now supported. Example: `@system.level.value + 5` or `2 + (@system.level.value * 2)`
+
+### Other Bonuses
+
+- Bond Strength {number}: `system.bonuses.bondStrength`
+- Turns {number}: `system.bonuses.turns`
+
+#### Incoming Recovery
+
+Applies to bonuses **received** when this actor recovers a specific resource.
+
+- Incoming Recovery (HP) {number}: `system.bonuses.incomingRecovery.hp`
+- Incoming Recovery (MP) {number}: `system.bonuses.incomingRecovery.mp`
+- Incoming Recovery (IP) {number}: `system.bonuses.incomingRecovery.ip`
+
+#### Outgoing Recovery
+
+Applies to bonuses **granted** when this actor causes another target to recover a specific resource.
+
+- Incoming Recovery (HP) {number}: `system.bonuses.incomingRecovery.hp`
+- Incoming Recovery (MP) {number}: `system.bonuses.incomingRecovery.mp`
+- Incoming Recovery (IP) {number}: `system.bonuses.incomingRecovery.ip`
+
+### Incoming Damage
+
+The Incoming Damage bonus represents modifiers that affect how much damage an actor receives when they are targeted by an attack or damaging effect. These bonuses can be applied universally or conditionally, based on the type of damage or the attacker’s species.
+
+#### Global Incoming Damage Bonuses
+
+- All: `system.bonuses.incomingDamage.all`
+- Melee: `system.bonuses.incomingDamage.melee`
+- Ranged: `system.bonuses.incomingDamage.ranged`
+- Spell: `system.bonuses.incomingDamage.spell`
+
+#### Weapon Incoming Damage Bonuses
+
+- Arcane {number}: `system.bonuses.incomingDamage.arcane`
+- Bow {number}: `system.bonuses.incomingDamage.bow`
+- Brawling {number}: `system.bonuses.incomingDamage.brawling`
+- Dagger {number}: `system.bonuses.incomingDamage.dagger`
+- Firearm {number}: `system.bonuses.incomingDamage.firearm`
+- Flail {number}: `system.bonuses.incomingDamage.flail`
+- Heavy {number}: `system.bonuses.incomingDamage.heavy`
+- Spear {number}: `system.bonuses.incomingDamage.spear`
+- Sword {number}: `system.bonuses.incomingDamage.sword`
+- Thrown {number}: `system.bonuses.incomingDamage.thrown`
+
+#### Affinity Incoming Damage Bonuses
+
+- Physical {number}: `system.bonuses.incomingDamage.physical`
+- Air {number}: `system.bonuses.incomingDamage.air`
+- Bolt {number}: `system.bonuses.incomingDamage.bolt`
+- Dark {number}: `system.bonuses.incomingDamage.dark`
+- Earth {number}: `system.bonuses.incomingDamage.earth`
+- Fire {number}: `system.bonuses.incomingDamage.fire`
+- Ice {number}: `system.bonuses.incomingDamage.ice`
+- Light {number}: `system.bonuses.incomingDamage.light`
+- Poison {number}: `system.bonuses.incomingDamage.poison`
+
+#### Species Incoming Damage Bonuses
+
+- Beast {number}: `system.bonuses.incomingDamage.beast`
+- Construct {number}: `system.bonuses.incomingDamage.construct`
+- Demon {number}: `system.bonuses.incomingDamage.demon`
+- Elemental {number}: `system.bonuses.incomingDamage.elemental`
+- Humanoid {number}: `system.bonuses.incomingDamage.humanoid`
+- Monster {number}: `system.bonuses.incomingDamage.monster`
+- Plant {number}: `system.bonuses.incomingDamage.plant`
+- Undead {number}: `system.bonuses.incomingDamage.undead`
 
 ### Character Specific Attributes
 
