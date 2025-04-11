@@ -289,7 +289,6 @@ Pick Normal (default) or Priority for this override:
 
 For the Effect Value, it can accept anything within `FU.damageTypes` such as `fire`, `ice`, `earth`, `bolt`, `air`, `dark`, `light`, `poison`, `untyped`.
 
-
 #### Equipped Items
 
 The following stores the ID of items inside their respective equipment slot.
@@ -323,11 +322,19 @@ The following stores the ID of items inside their respective equipment slot.
 - Multipart {string}: `system.multipart.value`
 - Rank {"soldier", "elite", "champion", "companion"}: `system.rank.value`
 - Champion Rank {number}: `system.rank.replacedSoldiers`
-- Companion Player Level {number}: `system.companion.playerLevel`
-- Companion Skill Level {number}: `system.companion.skillLevel`
+- Role {"custom", "brute", "hunter", "mage", "saboteur", "sentinel", "support"}: `system.role.value`
+- (Deprecated in V3) Companion Player Level {number}: `system.companion.playerLevel`
+- (Deprecated in V3) Companion Skill Level {number}: `system.companion.skillLevel`
 - useEquipment {boolean}: Used to determine if an NPC can use Equipment.
   - `system.useEquipment.value`
 - Associated Therioforms {string}: `system.associatedTherioforms`
+
+(V3.0.0) References
+
+References another actor and a specified skill for use with companion, decoy bait, and grand summoning.
+
+- Companion Player {ID}: `system.references.actor`
+- Companion Skill {UUID}: `system.references.skill`
 
 #### Study Roll
 
