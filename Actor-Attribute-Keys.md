@@ -287,6 +287,9 @@ Pick Normal (default) or Priority for this override:
 - Normal {FU.damageTypes}: `system.overrides.damageType.all.normal`
 - Priority {FU.damageTypes}: `system.overrides.damageType.all.priority`
 
+For the Effect Value, it can accept anything within `FU.damageTypes` such as `fire`, `ice`, `earth`, `bolt`, `air`, `dark`, `light`, `poison`, `untyped`.
+
+
 #### Equipped Items
 
 The following stores the ID of items inside their respective equipment slot.
