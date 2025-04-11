@@ -152,10 +152,10 @@ Effect Value: true
 
 #### Global Damage Bonuses
 
-- All: `system.bonuses.damage.all`
-- Melee: `system.bonuses.damage.melee`
-- Ranged: `system.bonuses.damage.ranged`
-- Spell: `system.bonuses.damage.spell`
+- All {number}: `system.bonuses.damage.all`
+- Melee {number}: `system.bonuses.damage.melee`
+- Ranged {number}: `system.bonuses.damage.ranged`
+- Spell {number}: `system.bonuses.damage.spell`
 
 #### Weapon Damage Bonuses
 
@@ -230,10 +230,10 @@ The Incoming Damage bonus represents modifiers that affect how much damage an ac
 
 #### Global Incoming Damage Bonuses
 
-- All: `system.bonuses.incomingDamage.all`
-- Melee: `system.bonuses.incomingDamage.melee`
-- Ranged: `system.bonuses.incomingDamage.ranged`
-- Spell: `system.bonuses.incomingDamage.spell`
+- All {number}: `system.bonuses.incomingDamage.all`
+- Melee {number}: `system.bonuses.incomingDamage.melee`
+- Ranged {number}: `system.bonuses.incomingDamage.ranged`
+- Spell {number}: `system.bonuses.incomingDamage.spell`
 
 #### Weapon Incoming Damage Bonuses
 
