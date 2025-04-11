@@ -203,7 +203,7 @@ As you can see here, `@system.level.value` represents the skill's level.
 
 [Note]: Arithmetic Operations are now supported. Example: `@system.level.value + 5` or `2 + (@system.level.value * 2)`
 
-### Other Bonuses
+#### Other Bonuses
 
 - Bond Strength {number}: `system.bonuses.bondStrength`
 - Turns {number}: `system.bonuses.turns`
@@ -224,18 +224,18 @@ Applies to bonuses **granted** when this actor causes another target to recover 
 - Incoming Recovery (MP) {number}: `system.bonuses.incomingRecovery.mp`
 - Incoming Recovery (IP) {number}: `system.bonuses.incomingRecovery.ip`
 
-### Incoming Damage
+#### Incoming Damage
 
 The Incoming Damage bonus represents modifiers that affect how much damage an actor receives when they are targeted by an attack or damaging effect. These bonuses can be applied universally or conditionally, based on the type of damage or the attacker’s species.
 
-#### Global Incoming Damage Bonuses
+##### Global Incoming Damage Bonuses
 
 - All {number}: `system.bonuses.incomingDamage.all`
 - Melee {number}: `system.bonuses.incomingDamage.melee`
 - Ranged {number}: `system.bonuses.incomingDamage.ranged`
 - Spell {number}: `system.bonuses.incomingDamage.spell`
 
-#### Weapon Incoming Damage Bonuses
+##### Weapon Incoming Damage Bonuses
 
 - Arcane {number}: `system.bonuses.incomingDamage.arcane`
 - Bow {number}: `system.bonuses.incomingDamage.bow`
@@ -248,7 +248,7 @@ The Incoming Damage bonus represents modifiers that affect how much damage an ac
 - Sword {number}: `system.bonuses.incomingDamage.sword`
 - Thrown {number}: `system.bonuses.incomingDamage.thrown`
 
-#### Affinity Incoming Damage Bonuses
+##### Affinity Incoming Damage Bonuses
 
 - Physical {number}: `system.bonuses.incomingDamage.physical`
 - Air {number}: `system.bonuses.incomingDamage.air`
@@ -260,7 +260,7 @@ The Incoming Damage bonus represents modifiers that affect how much damage an ac
 - Light {number}: `system.bonuses.incomingDamage.light`
 - Poison {number}: `system.bonuses.incomingDamage.poison`
 
-#### Species Incoming Damage Bonuses
+##### Species Incoming Damage Bonuses
 
 - Beast {number}: `system.bonuses.incomingDamage.beast`
 - Construct {number}: `system.bonuses.incomingDamage.construct`
@@ -270,6 +270,33 @@ The Incoming Damage bonus represents modifiers that affect how much damage an ac
 - Monster {number}: `system.bonuses.incomingDamage.monster`
 - Plant {number}: `system.bonuses.incomingDamage.plant`
 - Undead {number}: `system.bonuses.incomingDamage.undead`
+
+#### Overrides
+
+#### Damage Type Overrides
+
+This overrides the damage type for the specific type of attack
+
+- All {embedded}: `system.overrides.damageType.all.<key>`
+- Attack {embedded}: `system.overrides.damageType.attack.<key>`
+- Spell {embedded}: `system.overrides.damageType.spell.<key>`
+- Skill {embedded}: `system.overrides.damageType.skill.<key>`
+
+Pick Normal (default) or Priority for this override:
+
+- Normal {FU.damageTypes}: `system.overrides.damageType.all.normal`
+- Priority {FU.damageTypes}: `system.overrides.damageType.all.priority`
+
+#### Equipped Items
+
+The following stores the ID of items inside their respective equipment slot.
+
+- Armor {string}: `system.bonuses.equipped.armor`
+- Main Hand {string}: `system.bonuses.equipped.mainHand`
+- Off-Hand {string}: `system.bonuses.equipped.offHand`
+- Accessory {string}: `system.bonuses.equipped.accessory`
+- Phantom Hand {string}: `system.bonuses.equipped.phantom`
+- Arcanum {string}: `system.bonuses.equipped.arcanum`
 
 ### Character Specific Attributes
 
