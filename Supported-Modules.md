@@ -5,7 +5,7 @@
 
 ***
 
-**[FU Parser](https://github.com/xeqi/fu-parser):** An importer module. It imports legitimate english watermarked pdfs into foundry and also functions as a [fultimator](https://fabula-ultima-helper.web.app/) importer.
+**[FU Parser](https://github.com/xeqi/fu-parser):** An importer module. It imports legitimate english watermarked pdfs into foundry and also functions as a [fultimator](https://fultimator.com/) importer.
 >Manifest URL: `https://github.com/xeqi/fu-parser/releases/latest/download/module.json`
 
 ***
@@ -27,20 +27,17 @@
 
 ***
 
-**[Lookfar - GM Assistant](https://github.com/infrastructureaxolotl/lfd-lookfar-gm-assistant):** A system agnostic module with a built in travel roll helper (Outdated)
-
 - **[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module. This is straight forward, it provides roll tables for travel roll to help branch out ideas.
-
 >Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
 
 ***
 
-**[FabulaEffect](https://github.com/Christopher-R-Perkins/FabulaEffect)**: This module is intended to extend the Effect formulas. This is primarily for active effects and automation purposes.
+**[FabulaEffect](https://github.com/Christopher-R-Perkins/FabulaEffect)**: This module is intended to extend the Effect formulas. This is primarily for active effects and automation purposes. **Note:** may be redundant as of System V3.0.0
 Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEffect/master/Source/module.json`
 
 ***
 
-**[ProjectFU Theme](https://github.com/Element-Re/projectfu-theme/)**: A theme module that tries to capture the theme of the book, while taking design inspirations from a few jrpgs.
+**[ProjectFU Theme](https://github.com/Element-Re/projectfu-theme/)**: A theme module that tries to capture the theme of the book, while taking design inspirations from a few jrpgs. It also has a plethora of settings for designing your own sheet's colorscheme.
 >Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/download/module.json`
 
 ***
@@ -50,7 +47,7 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 
 ***
 
-**[Stage Manager](https://github.com/Unarekin/FoundryVTT-Stage-Manager)**: A powerful, multi-purpose module for Foundry VTT that can handle visual novel style dialogues as well as placing GUI elements on the screen. .
+**[Stage Manager](https://github.com/Unarekin/FoundryVTT-Stage-Manager)**: A powerful, multi-purpose module for Foundry VTT that can handle visual novel style dialogues as well as placing GUI elements on the screen.
 >Manifest URL: `https://github.com/Unarekin/FoundryVTT-Stage-Manager/releases/download/1.0.0-alpha2/module.json`
 
 ***
@@ -60,12 +57,17 @@ Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEff
 
 ***
 
-**[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module.
+**[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module. This adds more macros for automating Theatre Insert.
 >Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
+
+***
+
+- **[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
+Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
 
 ***
 
 ## Cool Macros
 
-- **[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers.
-- **[True Damage Modification Macro](https://gist.github.com/Element-Re/86ad1558c2ae7960e3ebf7778a4f763a)**: This macro will handle cases modifying incoming damage for cases like Defensive Mastery.
+- **[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers. **Note:** A precursor to Unarekin's ProjectFU Macros.
+- **[True Damage Modification Macro](https://gist.github.com/Element-Re/86ad1558c2ae7960e3ebf7778a4f763a)**: This macro will handle cases modifying incoming damage for cases like Defensive Mastery. **Note:** may be redundant as of System V3.0.0
