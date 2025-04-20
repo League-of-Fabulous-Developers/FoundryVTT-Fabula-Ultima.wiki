@@ -1,7 +1,7 @@
 # Main Team Supported modules
 
 **[ProjectFU Playtest Support](https://github.com/League-of-Fabulous-Developers/FoundryVTT-ProjectFU-Playtest):** This module aims to add support for classes and features that were present in playtest documents (Ex: arcane rework). Do note it only contains template sheets for inputting data, not the actual content itself. As a secondary goal, it is also intended as a showcase for how developers can integrate with the core ProjectFU system.
-> Manifest URL: `https://github.com/League-of-Fabulous-Developers/ProjectFU-Playtest/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/League-of-Fabulous-Developers/ProjectFU-Playtest/releases/latest/download/module.json`
 
 ***
 
@@ -21,19 +21,19 @@
 ***
 
 **[Community Homebrew](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima-Homebrew)**: A foundryvtt compendium of various homebrew from the Fabula Ultima Community. 
-> Manifest URL: `https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima-Homebrew/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima-Homebrew/releases/latest/download/module.json`
 
 ***
 
 ## Community Supported modules
 
 **[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
-Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
+>Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
 
 ***
 
 **[FU Roll Enhancements](https://github.com/Element-Re/fu-roll-enhancements):** Improves the experience when rolling items. Features Intelligent Random Auto Targeting, Auto Spend Resources, and Experimental Item Macro Support.
-> Manifest URL: `https://github.com/Element-Re/fu-roll-enhancements/releases/latest/download/module.json`
+>Manifest URL: `https://github.com/Element-Re/fu-roll-enhancements/releases/latest/download/module.json`
 
 ***
 
