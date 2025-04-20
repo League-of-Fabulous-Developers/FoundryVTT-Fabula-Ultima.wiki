@@ -27,6 +27,11 @@
 
 ## Community Supported modules
 
+- **[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
+Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
+
+***
+
 **[FU Roll Enhancements](https://github.com/Element-Re/fu-roll-enhancements):** Improves the experience when rolling items. Features Intelligent Random Auto Targeting, Auto Spend Resources, and Experimental Item Macro Support.
 > Manifest URL: `https://github.com/Element-Re/fu-roll-enhancements/releases/latest/download/module.json`
 
@@ -64,11 +69,6 @@
 
 **[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module. This adds more macros for automating Theatre Insert.
 >Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
-
-***
-
-- **[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
-Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
 
 ***
 
