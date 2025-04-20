@@ -27,7 +27,7 @@
 
 ## Community Supported modules
 
-- **[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
+**[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
 Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
 
 ***
