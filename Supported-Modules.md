@@ -20,6 +20,11 @@
 
 ***
 
+**[Community Homebrew](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima-Homebrew)**: A foundryvtt compendium of various homebrew from the Fabula Ultima Community. 
+> Manifest URL: `https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima-Homebrew/releases/latest/download/module.json`
+
+***
+
 ## Community Supported modules
 
 **[FU Roll Enhancements](https://github.com/Element-Re/fu-roll-enhancements):** Improves the experience when rolling items. Features Intelligent Random Auto Targeting, Auto Spend Resources, and Experimental Item Macro Support.
@@ -27,7 +32,7 @@
 
 ***
 
-- **[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module. This is straight forward, it provides roll tables for travel roll to help branch out ideas.
+**[Lookfar - Travel Assistant](https://github.com/slave2midna/lookfar)**: A fork of the `Lookfar - GM Assistant` module, which aims to fix all the bugs from the previous module. This is straight forward, it provides roll tables for travel roll to help branch out ideas.
 >Manifest URL: `https://github.com//slave2midna/lookfar/releases/latest/download/module.json`
 
 ***
