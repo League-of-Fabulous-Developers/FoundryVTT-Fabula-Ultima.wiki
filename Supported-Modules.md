@@ -32,8 +32,8 @@
 
 ***
 
-**[FabulaEffect](https://github.com/Christopher-R-Perkins/FabulaEffect)**: This module is intended to extend the Effect formulas. This is primarily for active effects and automation purposes. **Note:** may be redundant as of System V3.0.0
-Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEffect/master/Source/module.json`
+**[FabulaEffect](https://github.com/Christopher-R-Perkins/FabulaEffect)**: This module is intended to extend the Effect formulas. This is primarily for active effects and automation purposes. **Note:** Some features already implemented in System V3.0.0
+>Manifest URL: `https://raw.githubusercontent.com/Christopher-R-Perkins/FabulaEffect/master/Source/module.json`
 
 ***
 
