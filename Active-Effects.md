@@ -16,8 +16,8 @@ This tab is used for managing how long an active effect lasts and under what con
 - `Interval`: Indicates how many occurrences of the event must pass before the effect expires.
   - Interval of `2` with Event of `End of Turn` means the effect expires at the end of your next turn after it's applied.
 - `Tracking`: Defines whose turn is used to track the duration.
-  - `self` — The affected actor's turn
-  - `source` — The source actor's turn
+  - `self`: The affected actor's turn
+  - `source`: The source actor's turn
 
 ## Predicate
 
