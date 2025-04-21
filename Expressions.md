@@ -48,11 +48,11 @@ Duration for active effects in inline commands is controlled by the following va
 
 - `e` (event): Determines when the effect expires.  
   Supported value:
-  - `eot` — End of turn  
-  - `sot` — Start of turn  
-  - `eor` — End of round  
-  - `eos` — End of scene  
-  - `rest` — On rest  
+  - `eot`: End of turn  
+  - `sot`: Start of turn  
+  - `eor`: End of round  
+  - `eos`: End of scene  
+  - `rest`: On rest  
 
 - `i` (interval): Indicates how many occurrences of the event must pass before the effect expires.
   Example:
@@ -60,8 +60,8 @@ Duration for active effects in inline commands is controlled by the following va
 
 - `t` (tracking): Defines whose turn is used to track the duration.
   Supported value:
-  - `self` — The affected actor's turn
-  - `source` — The source actor's turn
+  - `self`: The affected actor's turn
+  - `source`: The source actor's turn
 
 ### Example
 
