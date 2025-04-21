@@ -45,3 +45,4 @@ _Note that the usage of `|` in the above is just to illustrate the options for a
 - `@EFFECT[Compendium.projectfu.skills.Cc1391vhlS1yIMrI]{Effect: Breach}`
 - `@WEAPON[fire]{Alter Weapon Damage Type (Fire)}`
 - `@CLOCK[brainwave-clock update 1]{Advance Brainwave Clock}`
+- `@CLOCK[brainwave-clock reset]{Reset Brainwave Clock}`
