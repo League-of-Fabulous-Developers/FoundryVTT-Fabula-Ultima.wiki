@@ -2,9 +2,9 @@ Active effects can be customized further to suit specific needs.
 
 ## Duration
 
-This tab is used for managing how long an active effect lasts and under what conditions it expires.
-
 ![image](https://github.com/user-attachments/assets/2bd03310-fbfc-45bd-a6aa-7a21e6c863c3)
+
+This tab is used for managing how long an active effect lasts and under what conditions it expires.
 
 - `Event`: Determines when the effect expires.  
   - Supported value:
@@ -21,9 +21,9 @@ This tab is used for managing how long an active effect lasts and under what con
 
 ## Predicate
 
-This tab is used to control when an effect becomes active, based on specific conditions or states.
-
 ![image](https://github.com/user-attachments/assets/6d22b194-d846-46ff-ac1b-a22bd0360801)
+
+This tab is used to control when an effect becomes active, based on specific conditions or states.
 
 - `Crisis Interaction`: Determines how the effect behaves in relation to a Crisis state.  
   - `active`: The effect is active *only* while in Crisis.  
