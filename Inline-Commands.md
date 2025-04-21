@@ -39,3 +39,30 @@ _Note that the usage of `|` in the above is just to illustrate the options for a
 - `@EFFECT[weak]`
 - `@EFFECT[Compendium.projectfu.skills.Cc1391vhlS1yIMrI]`
 - `@WEAPON[fire]`
+
+## Active Effect Duration
+
+Duration for active effects for inline commmands is controlled by a set of variables:
+
+- **`e` (event)** – Determines *when* the effect should expire. Supported values:
+  - `eot` — End of turn  
+  - `sot` — Start of turn  
+  - `eor` — End of round  
+  - `eos` — End of scene  
+  - `rest` — On rest  
+
+- **`i` (interval)** – Indicates *how many occurrences* of the event must pass before the effect expires.  
+  - Example: `i:2` with `e:eot` means the effect will expire at the **end of the second turn** after it's applied.
+
+- **`t` (tracking)** – Defines *whose turn* is used for tracking the duration.  
+  - `self` — Tracks duration based on the **actor who has the effect**.  
+  - `source` — Tracks duration based on the **actor who applied the effect**.
+
+
+### Example
+
+> **Breach** uses `e:sot i:1 t:source`.
+
+If you drag and drop the effect from the player's sheet onto a target:
+- The effect will expire at the **start of the source’s next turn**, not the target’s.
+- This is because `t:source` means the duration is counted from the source actor’s turn.
