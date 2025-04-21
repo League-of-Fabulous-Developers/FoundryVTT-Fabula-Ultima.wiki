@@ -14,7 +14,7 @@ This tab is used for managing how long an active effect lasts and under what con
     - `endOfScene`: End of scene
     - `rest`: On rest
 - `Interval`: Indicates how many occurrences of the event must pass before the effect expires.
-  - Interval of `2` with Event of `End of Turn` means the effect expires at the end of your next turn after it's applied.
+  - **Example:** Interval of `2` with Event of `End of Turn` means the effect expires at the end of your next turn after it's applied.
 - `Tracking`: Defines whose turn is used to track the duration.
   - Supported value:
     - `self`: The affected actor's turn
