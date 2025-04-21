@@ -56,7 +56,7 @@ Duration for active effects in inline commands is controlled by the following va
 
 - `i` (interval): Indicates how many occurrences of the event must pass before the effect expires.
   Example:
-  - `i:2` with `e:eot` means the effect expires at the end of the second turn after it's applied.
+  - `i:2` with `e:eot` means the effect expires at the end of the your next turn after it's applied.
 
 - `t` (tracking): Defines whose turn is used to track the duration.
   Supported value:
