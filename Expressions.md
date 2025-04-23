@@ -15,7 +15,7 @@ The system supports a custom syntax for expressions within the following context
 
 ### Macros
 - `&sl(...)`: Returns the level of the given skill owned by the actor by its fuid. For example, `&sl("defensive-mastery")`. You can find the fuid of an item in the Effects tab of an item sheet.
-- `&step(L5, L20, L40)`: Chooses one of the given values depending on the level of the actor. For example `&step(40,50,60)`
+- `&step(L5, L20, L40, L60)`: Chooses one of the given values depending on the level of the actor. For example `&step(0, 5, 10, 15)`
 
 ### Reference Functions and Properties
 
