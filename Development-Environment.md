@@ -27,6 +27,10 @@ For a work session I do the following:
 - Switch to a terminal tab and launch the server
 - Open my browser on localhost and login to my local world.
 
+### Webstorm Tips
+
+- `Shift + Shift` will bring up the quick search, an invaluable shortcut you will quickly grow to appreciate very much.
+
 ## Editing CSS
 
 The project uses SCSS, which gets compiled into CSS files during the pre-commit hook. If editing these one can spawn another terminal and run `npm run watch` in order to automatically watch for updates while working.
