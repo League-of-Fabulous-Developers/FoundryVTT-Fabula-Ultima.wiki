@@ -11,9 +11,6 @@ Determining the item type can be accessed through: `item.type`
 > [!WARNING]
 > Quality/Opportunity field will be removed at a later patch in favor of creating items that can be embedded within items
 
-> [!WARNING]
-> Dual Shield will be removed in a later patch in favor of equipping twin shield in the phantom/aux equipment slot, and equipping two shields in main and off hand respectively.
-
 ## Agnostic Items
 
 Description {string}: `system.description`
@@ -46,11 +43,11 @@ Source {string}: `system.source.value`
 - Quality* {string}: `system.quality.value`
 - Cost {number}: `system.cost.value`
 - Martial {number}: `system.isMartial.value`
-- Dual Shield* {boolean}: `system.isDualShield.value`
 
 ### Armor
-
+- DEF Attribute {'dex', 'ins', 'mig', 'wlp'}: `system.def.attribute`
 - Defense {number}: `system.def.value`
+- M.DEF Attribute {'dex', 'ins', 'mig', 'wlp'}: `system.mdef.attribute`
 - Magical Defense {number}: `system.mdef.value`
 - Initiative {number}: `system.init.value`
 - Quality* {string}: `system.quality.value`
@@ -69,25 +66,28 @@ Source {string}: `system.source.value`
 
 - Cost {number}: `system.cost.value`
 - Quantity {number}: `system.quantity.value`
-- Origin {'treasure', 'material', 'artifact'}: `system.origin.value`
+- Origin {string}: `system.origin.value`
+- Sub Type {'treasure', 'material', 'artifact'}: `system.subtype.value`
 
 ### Spell
 
 > [!NOTE]
 > In the future we hope to rework spells to better improve automation, this includes turning mp cost field into an integer, having a dropdown for target field.
 
-- Duration {string}: `system.duration.value`
-- Target {string}: `system.target.value`
-- Max Target {number}: `system.maxTargets.value`
-- Mp Cost* {string}: `system.mpCost.value`
+- Duration {'instantaneous', 'scene', 'special'}: `system.duration.value`
+- Target {'self', 'single', 'multiple', 'weapon', 'special'} `system.targeting.rule`
+- Max Target {number}: `system.targeting.max`
+- Resource Type {'hp', 'mp', 'ip', 'fp', 'exp', 'zenit'}: `system.cost.resource`
+- Resource Cost {number}: `system.cost.amount`
 - Opportunity* {string} : `system.opportunity`
 - Primary Attribute {'dex', 'ins', 'mig', 'wlp'}: `system.rollInfo.attributes.primary.value`
 - Secondary Attribute {'dex', 'ins', 'mig', 'wlp'}: `item.system.rollInfo.attributes.secondary.value`
 - Accuracy Bonus {number}: `system.rollInfo.accuracy.value`
-- Has Roll? {boolean}: `system.hasRoll.value`
+- Has Accuracy? {boolean}: `system.hasRoll.value`
 - Has Damage? {boolean}: `system.rollInfo.damage.hasDamage.value`
-- Damage Type {'physical', 'air', 'bolt', 'dark', 'earth', 'fire', 'ice', 'light', 'poison', 'untyped'}: `system.rollInfo.damage.type.lue`
+- Damage Type {'physical', 'air', 'bolt', 'dark', 'earth', 'fire', 'ice', 'light', 'poison', 'untyped'}: `system.rollInfo.damage.type.value`
 - Damage Bonus {number}: `system.rollInfo.damage.value`
+- Offensive {boolean}: `system.isOffensive.value`
 
 ### MiscAbility or "Features"
 
