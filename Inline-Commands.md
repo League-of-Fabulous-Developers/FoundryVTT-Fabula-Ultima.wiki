@@ -12,7 +12,7 @@ We provide support for clickable commands in the descriptions of items, which ar
 - `progType`: Supported value:
   - `update`: increment/decrement progress/clock by amount
   - `reset`: resets progress/clock to 0
-- `status’ : Supported value: `aura’, `barrier’, `crisis, `cover’, `flying’, `guard’, `provoked’, `slow’, `dazed’, `weak’, `shaken’, `enraged’, `poisoned’, `wlp-down’, `wlp-up’, `dex-down’, `dex-up’, `ins-down’, `ins-up’, `mig-down’, `mig-up’
+- `status` : Supported value: `aura`, `barrier`, `crisis, `cover`, `flying`, `guard`, `provoked`, `slow`, `dazed`, `weak`, `shaken`, `enraged`, `poisoned`, `wlp-down`, `wlp-up`, `dex-down`, `dex-up`, `ins-down`, `ins-up`, `mig-down`, `mig-up`
 
 ## Commands
 
