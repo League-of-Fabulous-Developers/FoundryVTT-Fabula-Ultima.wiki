@@ -70,7 +70,7 @@
 **[Theatre-Inserts-Automation](https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation)**:  For anyone who wishes to automate the theatre inserts module. This adds more macros for automating Theatre Insert.
 >Manifest URL: `https://github.com/Unarekin/FoundryVTT-Theatre-Inserts-Automation/releases/latest/download/module.json`
 
-**
+***
 
 **[FU Ace of Cards](https://github.com/mordachai/fu-ace-cards/)**: This module provides support for the ace of cards class.
 >Manifest URL: `https://raw.githubusercontent.com/mordachai/fu-ace-cards/refs/heads/main/module.json` 
