@@ -300,6 +300,31 @@ The following stores the ID of items inside their respective equipment slot.
 - Phantom Hand {string}: `system.bonuses.equipped.phantom`
 - Arcanum {string}: `system.bonuses.equipped.arcanum`
 
+#### Critical Threshold
+
+The following keys can be set to change the critical threshold from the default 6.
+
+- `flags.projectfu.critThreshold.accuracyCheck.all`
+- `flags.projectfu.critThreshold.accuracyCheck.melee`
+- `flags.projectfu.critThreshold.accuracyCheck.ranged`
+- `flags.projectfu.critThreshold.accuracyCheck.arcane`
+- `flags.projectfu.critThreshold.accuracyCheck.bow`
+- `flags.projectfu.critThreshold.accuracyCheck.brawling`
+- `flags.projectfu.critThreshold.accuracyCheck.dagger`
+- `flags.projectfu.critThreshold.accuracyCheck.firearm`
+- `flags.projectfu.critThreshold.accuracyCheck.flail`
+- `flags.projectfu.critThreshold.accuracyCheck.heavy`
+- `flags.projectfu.critThreshold.accuracyCheck.spear`
+- `flags.projectfu.critThreshold.accuracyCheck.sword`
+- `flags.projectfu.critThreshold.accuracyCheck.thrown`
+- `flags.projectfu.critThreshold.attributeCheck`
+- `flags.projectfu.critThreshold.groupCheck`
+- `flags.projectfu.critThreshold.initiativeCheck`
+- `flags.projectfu.critThreshold.magicCheck`
+- `flags.projectfu.critThreshold.openCheck`
+- `flags.projectfu.critThreshold.opposedCheck`
+- `flags.projectfu.critThreshold.supportCheck`
+
 ### Character Specific Attributes
 
 #### Character Statistics
