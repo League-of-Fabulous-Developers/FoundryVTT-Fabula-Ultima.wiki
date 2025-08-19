@@ -302,7 +302,8 @@ The following stores the ID of items inside their respective equipment slot.
 
 #### Critical Threshold
 
-The following keys can be set to change the critical threshold from the default 6.
+The following keys can be set to change the critical threshold from the default 6. 
+See the Fury skill 'Frenzy' for an example.
 
 - `flags.projectfu.critThreshold.accuracyCheck.all`
 - `flags.projectfu.critThreshold.accuracyCheck.melee`
