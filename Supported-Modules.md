@@ -75,6 +75,9 @@
 **[FU Ace of Cards](https://github.com/mordachai/fu-ace-cards/)**: This module provides support for the ace of cards class.
 >Manifest URL: `https://raw.githubusercontent.com/mordachai/fu-ace-cards/refs/heads/main/module.json` 
 
+**[FU Magical Girl Class](https://github.com/LeahAzure/Fabula-Ultima-Class--Magical-Girl)**: This module provides support for the third party magical girl class.
+>Manifest URL: `https://raw.githubusercontent.com/LeahAzure/Fabula-Ultima-Class--Magical-Girl/main/module.json` 
+
 ***
 
 ## Cool Macros
