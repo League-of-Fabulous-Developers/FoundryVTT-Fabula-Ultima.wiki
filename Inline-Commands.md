@@ -34,6 +34,18 @@ _Note that the usage of `|` in the above is just to illustrate the options for a
 - **Label**: A custom label defined like so: `@INLINE[...]{Free Hug}`
 - **Traits**: A list of traits, defined like so: `@INLINE[...|cool,non-lethal|]`
 
+#### Traits
+
+- IgnoreResistances: `ignore-resistances`
+- IgnoreImmunities: `ignore-immunities`
+- IgnoreAbsorption: `ignore-absorption`
+- AbsorbHalf: `absorb-half`
+- Absorb: `absorb`
+- MindPointLoss: `mind-point-loss`
+- MindPointAbsorption: `mind-point-absorption`
+- NonLethal: `non-lethal`
+- Base: `base`
+
 ### Examples
 
 - `@DMG[15 fire]`
