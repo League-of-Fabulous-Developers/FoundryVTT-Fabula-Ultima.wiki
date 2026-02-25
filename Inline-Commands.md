@@ -50,9 +50,9 @@ _Note that the usage of `|` in the above is just to illustrate the options for a
 
 The inline effect command has optional properties to manage the effect duration. They are not ordered arguments, but added at the end of the command.
 
-- 'event': The combat event that is checked for the interval. Supported values are `sot` (start of turn), `eot` (end of turn), `eos` (end of scene), `rest`.
-- 'interval": How long the effect would last. An integer, which defaults to 1.
-- 'tracking': Whose turn to use for the events.
+- `event`: The combat event that is checked for the interval. Supported values are `sot` (start of turn), `eot` (end of turn), `eos` (end of scene), `rest`.
+- `interval`: How long the effect would last. An integer, which defaults to 1.
+- `tracking`: Whose turn to use for the events.
 
 ### Examples
 
