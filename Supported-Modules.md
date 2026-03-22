@@ -48,6 +48,7 @@
 ***
 
 **[ProjectFU Theme](https://github.com/Element-Re/projectfu-theme/)**: A theme module that tries to capture the theme of the book, while taking design inspirations from a few jrpgs. It also has a plethora of settings for designing your own sheet's colorscheme.
+Note: Some features already implemented in System V4.6.0
 >Manifest URL: `https://github.com/Element-Re/projectfu-theme/releases/latest/download/module.json`
 
 ***
