@@ -13,7 +13,9 @@ This is the documentation for the unofficial Fabula Ultima game system for Found
 - [Supported Modules](Supported-Modules)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
 
-## Advanced
+## Automation
+
+If you wish to customize the actors (characters, NPCS) or their items this section's pages should contain what you need.
 
 - [Actor Attribute Keys](Actor-Attribute-Keys)
 - [Item Attribute Keys](Item-Attribute-Keys)
@@ -21,9 +23,15 @@ This is the documentation for the unofficial Fabula Ultima game system for Found
 - [Inline Commands](Inline-Commands)
 - [Checks V2](Checks-V2)
 - [Hooks](Hooks)
+
+## Customization
+
 - [System Settings](System-Settings)
 
 ## Developers
 
+If you wish to contribute to the project whether as a designer, engineer or artist you will want to review some of our guidelines.
+
+- [Art Guidelines]()
 - [Development Environment](Development-Environment)
 - [Data Entries](Data-Entries)
