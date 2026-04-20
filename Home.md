@@ -21,6 +21,7 @@ If you wish to customize the actors (characters, NPCS) or their items (equipment
 - [Item Attribute Keys](Item-Attribute-Keys)
 - [Inline Commands](Inline-Commands)
 - [Expressions](Expressions)
+- [Active Effects](Active Effects)
 
 ## Scripting
 
