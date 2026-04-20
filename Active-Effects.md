@@ -47,6 +47,21 @@ This tab includes advanced features such as progress tracks (clocks, resources, 
 6. `Max`: The maximum value the clock can reach before it completes
 7. `Controls`: The interactive buttons for incrementing/decrementing the clock. You can also click the effect image to send the clock progress to chat.
 
-
 ### Rule Elements
+
+The system introduced a comprehensive automation solution in order to enable the automation of many of the core rulebook classes and skills, which could not be easily expressed (or at all) via active effect changes. We call them Rule Elements, or REs for short. Nowadays many of our compendium entries for classes and skills contain them.
+
+INSERT DIAGRAM SHOWING HOW EVENTS TRIGGER RULE ELEMENTS IN EFFECTS.
+
+Each rule element contains one specific rule trigger, `N` rule predicates and `N` rule actions (which is what actually end up doing something).
+
+#### Rule Triggers
+
+Each rule trigger is tied to one or a few specific events dispatched elsewhere in the system.
+
+#### Rule Predicates
+
+During
+
+#### Rule Actions
 
