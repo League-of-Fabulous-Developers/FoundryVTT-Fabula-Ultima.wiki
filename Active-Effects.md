@@ -1,6 +1,4 @@
-Active effects can be customized further to suit specific needs.
-
-The system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them.
+Active effects are used in Foundry to customize both actors and items, allowing for automating things such as adding bonuses, changing properties and much more. Our system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them.
 
 ## Duration
 
@@ -33,11 +31,11 @@ This tab is used to control when an effect becomes active, based on specific con
   - `inactive`: The effect is active *only* while **not** in Crisis.  
   - `none`: The effect is always active, regardless of Crisis state.
 
-## Rule
+## Rules
 
 ![image](https://github.com/user-attachments/assets/551c9046-d723-47de-a4a4-817f9ed24139)
 
-This tab includes advanced features such as clocks, which allow you to track progress.
+This tab includes advanced features such as progress tracks (clocks, resources, etc).
 
 ### Clocks
 
@@ -48,3 +46,7 @@ This tab includes advanced features such as clocks, which allow you to track pro
 5. `Step`: The amount by which the clock increments or decrements when advanced.  
 6. `Max`: The maximum value the clock can reach before it completes
 7. `Controls`: The interactive buttons for incrementing/decrementing the clock. You can also click the effect image to send the clock progress to chat.
+
+
+### Rule Elements
+
