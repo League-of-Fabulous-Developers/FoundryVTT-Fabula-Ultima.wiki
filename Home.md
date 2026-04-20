@@ -43,6 +43,6 @@ The following pages contain information on how to customize the system to use op
 
 If you wish to contribute to the project whether as a designer, engineer or artist you will want to review some of our guidelines.
 
-- [Art Guidelines]()
+- [Art Guidelines](Art-Guidelines)
 - [Development Environment](Development-Environment)
 - [Data Entries](Data-Entries)
