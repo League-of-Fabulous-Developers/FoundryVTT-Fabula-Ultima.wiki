@@ -1,5 +1,7 @@
 Active effects can be customized further to suit specific needs.
 
+The system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them.
+
 ## Duration
 
 ![image](https://github.com/user-attachments/assets/2bd03310-fbfc-45bd-a6aa-7a21e6c863c3)
