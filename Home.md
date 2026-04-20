@@ -15,12 +15,12 @@ This is the documentation for the unofficial Fabula Ultima game system for Found
 
 ## Automation
 
-If you wish to customize the actors (characters, NPCS) or their items this section's pages should contain what you need.
+If you wish to customize the actors (characters, NPCS) or their items or learn how to implement certain mechanics for them, this section's pages should contain what you need.
 
 - [Actor Attribute Keys](Actor-Attribute-Keys)
 - [Item Attribute Keys](Item-Attribute-Keys)
-- [Expressions](Expressions)
 - [Inline Commands](Inline-Commands)
+- [Expressions](Expressions)
 - [Checks V2](Checks-V2)
 - [Hooks](Hooks)
 
