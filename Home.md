@@ -1,5 +1,6 @@
-<img width="536" height="192" alt="pfu_wiki_banner" src="https://github.com/user-attachments/assets/1fcfce99-6c4c-4cef-b9a2-9d701b415735" />
-
+<div align="center">
+    <img width="800" height="286" alt="pfu_wiki_banner" src="https://github.com/user-attachments/assets/1fcfce99-6c4c-4cef-b9a2-9d701b415735" />
+</div>
 # Contents
 
 This is the documentation for the unofficial Fabula Ultima game system for FoundryVTT.
