@@ -26,9 +26,11 @@ If you wish to customize the actors (characters, NPCS) or their items this secti
 
 ## Customization
 
+The following pages contain information on how to customize the system to use optional settings, themes, optional sub-systems, etc.
+
 - [System Settings](System-Settings)
 
-## Developers
+## Contributions
 
 If you wish to contribute to the project whether as a designer, engineer or artist you will want to review some of our guidelines.
 
