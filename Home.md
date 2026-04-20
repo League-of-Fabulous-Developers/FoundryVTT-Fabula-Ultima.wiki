@@ -21,6 +21,11 @@ If you wish to customize the actors (characters, NPCS) or their items or learn h
 - [Item Attribute Keys](Item-Attribute-Keys)
 - [Inline Commands](Inline-Commands)
 - [Expressions](Expressions)
+
+## Scripting
+
+The following pages contain information useful when developing world scripts or modules.
+
 - [Checks V2](Checks-V2)
 - [Hooks](Hooks)
 
