@@ -42,7 +42,7 @@ Each active effect in our system can have a variable number of rule elements. No
 
 #### Design
 
-Each rule element contains:
+Each rule element contains the following:
 
 - **Rule Trigger**: A trigger which is mapped to at least one (sometimes a couple) events dispatched by the system. For example, the _damage rule trigger_ is is valid for a damage event. 
 - **Rule Predicates**: An optional amount of predicates which are used for further predication based on the context. Each rule predicate evaluates the given context at the time of evaluation. This includes not just the properties of the event but also properties on the actors referenced in the event, etc. While many rule predicates are designed to work across any event, some of them are obviously meant to further filter specific events (such as events involving checks).
