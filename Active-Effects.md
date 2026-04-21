@@ -30,7 +30,9 @@ These options toggle optional stacking mechanisms for when the same effect (by f
 
 ### Rule Elements
 
-The system introduced a comprehensive automation solution in order to enable the automation of many of the core rulebook classes and skills, which could not be easily expressed (or at all) via active effect changes. We call them Rule Elements, or REs for short. Nowadays many of our compendium entries for classes and skills contain them.
+The system introduced a comprehensive automation solution in order to enable the automation of many of the core rulebook classes and skills, which could not be easily expressed (or at all) via active effect changes. We call this overall system **Rule Elements**, or REs for short. 
+
+Each active effect in our system can have a variable number of rule elements. Nowadays many of our compendium entries for classes and skills contain them.
 
 INSERT DIAGRAM SHOWING HOW EVENTS TRIGGER RULE ELEMENTS IN EFFECTS.
 
