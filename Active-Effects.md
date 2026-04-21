@@ -38,11 +38,21 @@ Each active effect in our system can have a variable number of rule elements. No
 
 <img width="972" height="761" alt="Rule Elements(1)" src="https://github.com/user-attachments/assets/78f1fef7-9e06-472a-8b0a-d8b1b40089b6" />
 
-Each rule element contains one specific rule trigger, a variable amount of optional rule predicates and a variable amount of rule actions (which is what actually end up changing the world state).
+Each rule element contains:
+
+- One **rule trigger**, which targets at least one (sometimes a couple) events dispatched by the system.
+- A variable amount of **rule predicates**, which are used for further predication based on the context.
+- A variable amount of **rule actions**, which execute logic and change the world state.
+
+When a rule element is _evaluated_, the following happens:
+
+1. It evaluates the rule trigger. If the validation is successful, continue onto the next step.
+2. If any rule predicates are present, evaluate each of them. If all validations are successful, proceed to the next step.
+3. For each rule action, now execute it. Whether these actions are executed on the source actor of the event, or the one with the current rule element, or any other possible actors depends on its **selector**.
 
 #### Rule Triggers
 
-Each rule trigger is tied to one or a few specific events dispatched elsewhere in the system.
+Each rule trigger is tied to one or more events dispatched by the the system. It evaluates that event and if it matches the validation properties of the trigger, it signals to the 
 
 #### Rule Predicates
 
