@@ -1,5 +1,8 @@
 We provide support for clickable commands in the descriptions of items, which are often then posted as chat messages.
 
+<img width="480" height="auto" alt="image" src="https://github.com/user-attachments/assets/3daebf2d-93c0-4a09-9f95-e74a61eded2b" />
+
+
 ## Inputs
 
 - `amount` and `modifier` (used in `DMG`, `GAIN`, `LOSS`): Accept either a number or an [expression](Expressions)
