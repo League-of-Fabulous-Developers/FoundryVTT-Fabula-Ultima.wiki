@@ -20,11 +20,11 @@ This is the documentation for the unofficial Fabula Ultima game system for Found
 
 If you wish to customize the actors (characters, NPCS) or their items (equipment, attacks, spells) or learn how to implement certain mechanics for them, this section's pages should contain what you need.
 
+- [Inline Commands](Inline-Commands)
+- [Active Effects](Active-Effects)
+- [Expressions](Expressions)
 - [Actor Attribute Keys](Actor-Attribute-Keys)
 - [Item Attribute Keys](Item-Attribute-Keys)
-- [Inline Commands](Inline-Commands)
-- [Expressions](Expressions)
-- [Active Effects](Active-Effects)
 
 ## Scripting
 
