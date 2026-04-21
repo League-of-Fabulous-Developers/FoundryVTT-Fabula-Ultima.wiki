@@ -1,35 +1,4 @@
-Active effects are used in Foundry to customize both actors and items, allowing for automating things such as adding bonuses, changing properties and much more. Our system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them.
-
-## Duration
-
-![image](https://github.com/user-attachments/assets/2bd03310-fbfc-45bd-a6aa-7a21e6c863c3)
-
-This tab is used for managing how long an active effect lasts and under what conditions it expires.
-
-- `Event`: Determines when the effect expires.  
-  - Supported value:
-    - `endOfTurn`: End of turn
-    - `startOfTurn`: Start of turn
-    - `endOfRound`: End of round
-    - `endOfScene`: End of scene
-    - `rest`: On rest
-- `Interval`: Indicates how many occurrences of the event must pass before the effect expires.
-  - **Example:** Interval of `2` with Event of `End of Turn` means the effect expires at the end of your next turn after it's applied.
-- `Tracking`: Defines whose turn is used to track the duration.
-  - Supported value:
-    - `self`: The affected actor's turn
-    - `source`: The source actor's turn
-
-## Predicate
-
-![image](https://github.com/user-attachments/assets/6d22b194-d846-46ff-ac1b-a22bd0360801)
-
-This tab is used to control when an effect becomes active, based on specific conditions or states.
-
-- `Crisis Interaction`: Determines how the effect behaves in relation to a Crisis state.  
-  - `active`: The effect is active *only* while in Crisis.  
-  - `inactive`: The effect is active *only* while **not** in Crisis.  
-  - `none`: The effect is always active, regardless of Crisis state.
+Active effects are used in Foundry to customize both actors and items, allowing for automating things such as adding bonuses, changing properties and much more. Our system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them in terms of importance.
 
 ## Rules
 
@@ -65,3 +34,34 @@ During
 
 #### Rule Actions
 
+
+## Duration
+
+![image](https://github.com/user-attachments/assets/2bd03310-fbfc-45bd-a6aa-7a21e6c863c3)
+
+This tab is used for managing how long an active effect lasts and under what conditions it expires.
+
+- `Event`: Determines when the effect expires.  
+  - Supported value:
+    - `endOfTurn`: End of turn
+    - `startOfTurn`: Start of turn
+    - `endOfRound`: End of round
+    - `endOfScene`: End of scene
+    - `rest`: On rest
+- `Interval`: Indicates how many occurrences of the event must pass before the effect expires.
+  - **Example:** Interval of `2` with Event of `End of Turn` means the effect expires at the end of your next turn after it's applied.
+- `Tracking`: Defines whose turn is used to track the duration.
+  - Supported value:
+    - `self`: The affected actor's turn
+    - `source`: The source actor's turn
+
+## Predicate
+
+![image](https://github.com/user-attachments/assets/6d22b194-d846-46ff-ac1b-a22bd0360801)
+
+This tab is used to control when an effect becomes active, based on specific conditions or states.
+
+- `Crisis Interaction`: Determines how the effect behaves in relation to a Crisis state.  
+  - `active`: The effect is active *only* while in Crisis.  
+  - `inactive`: The effect is active *only* while **not** in Crisis.  
+  - `none`: The effect is always active, regardless of Crisis state.
