@@ -38,27 +38,21 @@ Each active effect in our system can have a variable number of rule elements. No
 
 <img width="972" height="761" alt="Rule Elements(1)" src="https://github.com/user-attachments/assets/78f1fef7-9e06-472a-8b0a-d8b1b40089b6" />
 
+#### Design
+
+<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/a69f7ee4-504c-4635-ae1b-f9bf6bbc1cb1" />
+
 Each rule element contains:
 
-- One **rule trigger**, which targets at least one (sometimes a couple) events dispatched by the system.
-- A variable amount of **rule predicates**, which are used for further predication based on the context.
-- A variable amount of **rule actions**, which execute logic and change the world state.
+- **Rule Trigger**: A trigger which is mapped to at least one (sometimes a couple) events dispatched by the system. For example, the _damage rule trigger_ is is valid for a damage event. 
+- **Rule Predicates**: An optional amount of predicates which are used for further predication based on the context. Each rule predicate evaluates the given context at the time of evaluation. This includes not just the properties of the event but also properties on the actors referenced in the event, etc. While many rule predicates are designed to work across any event, some of them are obviously meant to further filter specific events (such as events involving checks).
+- **Rule Actions**: A variable amount of actions which execute logic and change the world state, whether that be updating an actor to apply damage, post a chat message, perform a check, etc.
 
 When a rule element is _evaluated_, the following happens:
 
 1. It evaluates the rule trigger. If the validation is successful, continue onto the next step.
 2. If any rule predicates are present, evaluate each of them. If all validations are successful, proceed to the next step.
 3. For each rule action, now execute it. Whether these actions are executed on the source actor of the event, or the one with the current rule element, or any other possible actors depends on its **selector**.
-
-#### Rule Triggers
-
-Each rule trigger is tied to one or more events dispatched by the the system. It evaluates that event and if it matches the validation properties of the trigger, it signals to the 
-
-#### Rule Predicates
-
-During
-
-#### Rule Actions
 
 ## Duration
 
