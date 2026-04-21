@@ -1,4 +1,6 @@
-Active effects are used in Foundry to customize both actors and items, allowing for automating things such as adding bonuses, changing properties and much more. Our system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them in terms of importance.
+Active effects are used in Foundry to customize both actors and items, allowing for automating things such as adding bonuses, changing properties and much more. Our system extends Foundry's base Active Effect class, mainly through the usage of our custom `ActiveEffectDataModel` which contains various properties used by our automation. 
+
+Let's go over the tabs in the active effect window in terms of importance.
 
 ## Changes
 
