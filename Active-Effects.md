@@ -2,7 +2,7 @@ Active effects are used in Foundry to customize both actors and items, allowing 
 
 ## Rules
 
-<img width="740" height="519" alt="image" src="https://github.com/user-attachments/assets/8d216639-866c-41c7-930b-49d5e0bcc08e" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/8d216639-866c-41c7-930b-49d5e0bcc08e" />
 
 This tab includes advanced features such as:
 
@@ -34,9 +34,11 @@ The system introduced a comprehensive automation solution in order to enable the
 
 Each active effect in our system can have a variable number of rule elements. Nowadays many of our compendium entries for classes and skills contain them.
 
-INSERT DIAGRAM SHOWING HOW EVENTS TRIGGER RULE ELEMENTS IN EFFECTS.
+#### Architecture
 
-Each rule element contains one specific rule trigger, `N` rule predicates and `N` rule actions (which is what actually end up doing something).
+<img width="972" height="761" alt="Rule Elements(1)" src="https://github.com/user-attachments/assets/78f1fef7-9e06-472a-8b0a-d8b1b40089b6" />
+
+Each rule element contains one specific rule trigger, a variable amount of optional rule predicates and a variable amount of rule actions (which is what actually end up changing the world state).
 
 #### Rule Triggers
 
@@ -47,7 +49,6 @@ Each rule trigger is tied to one or a few specific events dispatched elsewhere i
 During
 
 #### Rule Actions
-
 
 ## Duration
 
