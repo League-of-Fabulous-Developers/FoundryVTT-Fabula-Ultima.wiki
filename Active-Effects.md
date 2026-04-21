@@ -30,6 +30,8 @@ These options toggle optional stacking mechanisms for when the same effect (by f
 
 ### Rule Elements
 
+<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/a69f7ee4-504c-4635-ae1b-f9bf6bbc1cb1" />
+
 The system introduced a comprehensive automation solution in order to enable the automation of many of the core rulebook classes and skills, which could not be easily expressed (or at all) via active effect changes. We call this overall system **Rule Elements**, or REs for short. 
 
 Each active effect in our system can have a variable number of rule elements. Nowadays many of our compendium entries for classes and skills contain them.
@@ -39,8 +41,6 @@ Each active effect in our system can have a variable number of rule elements. No
 <img width="972" height="761" alt="Rule Elements(1)" src="https://github.com/user-attachments/assets/78f1fef7-9e06-472a-8b0a-d8b1b40089b6" />
 
 #### Design
-
-<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/a69f7ee4-504c-4635-ae1b-f9bf6bbc1cb1" />
 
 Each rule element contains:
 
