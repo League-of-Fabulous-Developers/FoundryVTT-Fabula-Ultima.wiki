@@ -1,5 +1,11 @@
 Active effects are used in Foundry to customize both actors and items, allowing for automating things such as adding bonuses, changing properties and much more. Our system extends Foundry's base Active Effect class, mainly through the usage of its custom `ActiveEffectDataModel` it which contains various properties used by our automation. Let's go over them in terms of importance.
 
+## Changes
+
+<img width="1066" height="470" alt="image" src="https://github.com/user-attachments/assets/874c677d-afd7-4476-bf0b-e84120587438" />
+
+Many of our simpler automation can be used directly through the application of active effect changes, which can be used to modify specific properties on actors or items. For the full list of these attribute keys, see them for [actors](Actor-Attribute-Keys) and [items](Item-Attribute-Keys).
+
 ## Rules
 
 <img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/8d216639-866c-41c7-930b-49d5e0bcc08e" />
