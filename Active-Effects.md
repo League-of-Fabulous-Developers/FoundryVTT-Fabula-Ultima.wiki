@@ -2,19 +2,31 @@ Active effects are used in Foundry to customize both actors and items, allowing 
 
 ## Rules
 
-![image](https://github.com/user-attachments/assets/551c9046-d723-47de-a4a4-817f9ed24139)
+<img width="740" height="519" alt="image" src="https://github.com/user-attachments/assets/8d216639-866c-41c7-930b-49d5e0bcc08e" />
 
-This tab includes advanced features such as progress tracks (clocks, resources, etc).
+This tab includes advanced features such as:
 
-### Clocks
+- Trackers (used for clocks, resources, etc), 
+- Stacking
+- Rule Elements
 
-1. `Toggle Clock`: Enables or disables the use of a clock for this active effect.  
-2. `Identifier`: A unique ID for the clock, used for automation. It’s highly recommended to use lowercase letters, replace spaces with hyphens (`-`), and avoid using special characters.  
-3. `Name`: The display name of the clock, shown in the UI.  
-4. `Current`: The current value or progress of the clock.  
-5. `Step`: The amount by which the clock increments or decrements when advanced.  
-6. `Max`: The maximum value the clock can reach before it completes
-7. `Controls`: The interactive buttons for incrementing/decrementing the clock. You can also click the effect image to send the clock progress to chat.
+### Trackers
+
+Each AE in our system is capable of having a single tracker, which can be used for things such as clocks, resource points, etc.
+
+- `Toggle`: Enables or disables the use of a clock for this active effect.  
+- `Identifier`: A unique ID for the clock, used for automation. It’s highly recommended to use lowercase letters, replace spaces with hyphens (`-`), and avoid using special characters.  
+- `Name`: The display name of the clock, shown in the UI.  
+- `Current`: The current value or progress of the clock.  
+- `Max`: The maximum value the clock can reach before it completes
+- `Style:` How to render the tracker (such as a clock, progress bar)
+
+### Stacking
+
+These options toggle optional stacking mechanisms for when the same effect (by fuid) is applied on the actor.
+
+- `Progress`: Whether to increment the progress track when the same effect is re-applied.
+- `Duration`: Whether to extend the duration of the effect when the same effect is re-applied.
 
 ### Rule Elements
 
