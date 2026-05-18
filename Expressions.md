@@ -16,6 +16,7 @@ The system supports a custom syntax for expressions within the following context
 - `$tsc`: Returns the number of status effects on target
 - `$bc`: Returns the total amount of bonds
 - `$mbs`: Returns the highest bond strength from an actor's list of bonds.
+- `$hr`: Returns the High Roll of the Check. Defaults to 0 if there is no Check involved with the expression.
 
 ### Macros
 - `&sl(...)`: Returns the level of the given skill owned by the actor by its fuid. For example, `&sl("defensive-mastery")`. You can find the fuid of an item in the Effects tab of an item sheet.
