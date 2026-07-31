@@ -30,7 +30,7 @@
 
 ***
 
-## Community Supported modules
+# Community Supported modules
 
 **[Azure Compendia](https://github.com/Azurelol/fu-azure-compendia)**: A homebrew compendium by Azurelol, contains a bunch of premade homebrew content and built-in animations
 >Manifest: `https://github.com/Azurelol/fu-azure-compendia/releases/latest/download/module.json`
@@ -77,7 +77,7 @@ The following modules make use of [Babele](https://foundryvtt.com/packages/babel
 - [Deutsche Übersetzung](https://github.com/rustywrecks/pfu-babele-german)
 - [Português Brasileiro](https://github.com/lamegal/pfu-babele-ptbr)
 
-## Cool Macros
+# Cool Macros
 
 - **[Unarekin's Apply Damage Macro](https://gist.github.com/Unarekin/1847b3e1821aaa638b047a64899fefb7)**:  This macro will handle adjusting a token's HP, MP, and/or IP, as well as Zero Powers. **Note:** A precursor to Unarekin's ProjectFU Macros.
 - **[True Damage Modification Macro](https://gist.github.com/Element-Re/86ad1558c2ae7960e3ebf7778a4f763a)**: This macro will handle cases modifying incoming damage for cases like Defensive Mastery. **Note:** may be redundant as of System V3.0.0
